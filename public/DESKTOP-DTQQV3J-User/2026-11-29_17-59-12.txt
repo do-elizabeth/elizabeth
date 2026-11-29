@@ -1,0 +1,535 @@
+﻿  [LMB]
+  [->][->][->][->]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:35:58  [brave.exe] (1) Facebook - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:36:16  [brave.exe] RIDE bACK - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:36:20  [brave.exe] 收件匣 (25,138) - south830325@gmail.com - Gmail - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:36:23  [brave.exe] 新分頁 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  ru83w84tk [ENTER]
+  [ENTER]
+
+--- WINDOW  2026/11/29 17:36:33  [brave.exe] google.com/search?q=假踏車&oq=假踏車&sourceid=chrome&ie=UTF-8 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:36:34  [brave.exe] 假踏車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Bk]rul3[ENTER]
+  [ENTER]
+
+--- WINDOW  2026/11/29 17:36:39  [brave.exe] google.com/search?q=腳踏車&sca_esv=e2b8db74aba9190c&sxsrf=AKL5yDjTvp5PJp-GH5deuLrZLiBbo0Fgzw%3A1795944993414&ei=IfILa_PfGLuk2roPwvKv0As&biw=2560&bih=1323&uact=5&oq=腳踏車&gs_lp=Egxnd3Mtd2l6LXNlcnAiCeiFs-i4j-i7ijIHECMYtAQYJzIKECMY8AUYtAQYJzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIIEAAYgAQYsQMyChAAGIAEGIoFGEMyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATIFEAAYgAQyBRAAGIAESIQfUKUUWJ8bcAN4AZABAJgBY6ABygKqAQE1uAEDyAEA-AEBmAIIoAL_AsICChAAGEcY1gQYsAPCAg4QABjkAhjWBBiwA9gBAcICFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBwgIEEAAYHsICBhAAGAcYHsICCBAAGIAE
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:36:40  [brave.exe] 腳踏車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]c
+  [Clipboard]
+  腳踏車
+  [LMB]
+
+--- WINDOW  2026/11/29 17:36:44  [brave.exe] YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]v[ENTER]
+
+--- WINDOW  2026/11/29 17:36:48  [brave.exe] 腳踏車 - YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:37:35  [brave.exe] 收件匣 (25,139) - south830325@gmail.com - Gmail - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:37:37  [brave.exe] 腳踏車 - YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Ctrl]c
+  [LMB]
+
+--- WINDOW  2026/11/29 17:37:40  [brave.exe] 腳踏車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]v[ENTER]
+
+--- WINDOW  2026/11/29 17:37:43  [brave.exe] google.com/search?q=腳踏車&oq=腳踏車&sourceid=chrome&ie=UTF-8 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:37:43  [brave.exe] 腳踏車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:37:50  [brave.exe] 24h.pchome.com.tw/region/DEAO - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:37:51  [brave.exe] 自行車 - PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:38:29  [brave.exe] 24h.pchome.com.tw/prod/DEAO2J-A900HLE11 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:38:29  [brave.exe] Segway 賽格威 電動滑板車 F2 升級版 續航可達40公里 - PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:38:32  [brave.exe] 自行車 - PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:38:46  [brave.exe] 24h.pchome.com.tw/store/?fq=/R/DEAO/new - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:38:46  [brave.exe] PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:38:47  [brave.exe] 單車 滑板車新上架商品 - PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:38:54  [brave.exe] 自行車 - PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:39:02  [brave.exe] 24h.pchome.com.tw/store/DEAOSX - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:39:02  [brave.exe] 本月主打星 | 單車 滑板車 - PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  2000
+  [LMB]
+  500
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:39:19  [brave.exe] 24h.pchome.com.tw/prod/DEAOWS-A900F6VLH - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:39:20  [brave.exe] Fusin B101 20吋21速 後貨架擋泥板折疊車 (戶外休閒最佳實用選擇) - PChome 24h購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:39:41  [brave.exe] 未命名 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:39:42  [brave.exe] google.com/search?q=折疊車&sourceid=chrome&ie=UTF-8&source=chrome.ctxt - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:39:43  [brave.exe] 折疊車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:39:49  [brave.exe] google.com/search?q=折疊車&sca_esv=e2b8db74aba9190c&sxsrf=AKL5yDhTW3AR53CT8-BlfLFnOmt10uGcbw:1795945182020&source=univ&udm=28&ved=1t:6869&ictx=111&biw=2560&bih=1323&dpr=1 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:39:49  [brave.exe] 折疊車 - Google 購物 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:39:51  [brave.exe] 折疊車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:39:58  [brave.exe] google.com/search?q=折疊車&sca_esv=e2b8db74aba9190c&sxsrf=AKL5yDjjq8FoH8fVVGAxEq3fwXLswbPe-w:1795945191395&ei=5_ILa6bJF8q52roPoYGLoAo&start=10&sa=N&sstk=AYl2yk-y3n6KRYQ3VY9tf1SBeHAu-KDA_Q370ti26MV2Tt6RMfBFCcc-w7dtCimnfzyByrtKk2Hp-L4gIQZxGxhpxF2p8KBxsAJVsg&ved=2ahUKEwjm2KyZ8ayYAxXKnFYBHaHAAqQQ8tMDegQIPhAE&biw=2560&bih=1323&dpr=1 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:39:59  [brave.exe] 折疊車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:40:09  [brave.exe] google.com/search?q=折疊車&sca_esv=e2b8db74aba9190c&sxsrf=AKL5yDhaaFqCPKzzaW2XUnE0poZSJuzD1w:1795945198703&ei=7vILa5i0Kpje2roPlJGMiAk&start=20&sa=N&sstk=AYl2yk-RtHu-X6arn4ffvm6HAU6Irf4eTm6Lt-trs1j9eUBV9lU9AJssNtvHBM0uiuc7VNaKvaTAYa14YTB02KFtoVBfmS2-3hhJu0eWDd1KsM2eLtJQECQH55SZ3pyxKawx&ved=2ahUKEwiY4-qc8ayYAxUYr1YBHZQIA5E4ChDy0wN6BAg0EAc&biw=2560&bih=1323&dpr=1 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:40:09  [brave.exe] 折疊車 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+   dj4q/6[ENTER]
+  [ENTER]
+
+--- WINDOW  2026/11/29 17:40:17  [brave.exe] google.com/search?q=折疊車+庫彭&sca_esv=e2b8db74aba9190c&biw=2560&bih=1323&sxsrf=AKL5yDg6bTsKlomMTqsmzFZ9pDlrGjIxKA%3A1795945209174&ei=-fILa5GSCpyo2roPg-zYwAE&uact=5&oq=折疊車+庫彭&gs_lp=Egxnd3Mtd2l6LXNlcnAiEOaKmOeWiui7iiDluqvlva0yBxAhGAoYoAFImhxQ9gNY1BlwAXgBkAEAmAFxoAGQA6oBAzYuMbgBA8gBAPgBAZgCCKACsQPCAgoQABhHGNYEGLADwgIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQHCAgUQABiABMICBBAAGB7CAggQABiABBiiBMICBRAAGO8FwgIFECEYoAGYAwCIBgGQBgq6BgQIARgZkgcDNy4xoAevDLIHAzYuMbgHqgPCBwUwLjYuMsgHFIAIAQ&sclient=gws-wiz-serp - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:40:18  [brave.exe] 折疊車 庫彭 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:40:20  [brave.exe] google.com/search?sca_esv=e2b8db74aba9190c&sxsrf=AKL5yDg-nzu2uQ3zNUk4zIPU6uo2_UY5pw:1795945217807&q=折疊車+酷澎&sa=X&ved=2ahUKEwi-5Pil8ayYAxX2k1YBHWooOKcQ7xYoAHoECBcQAQ&biw=2560&bih=1323&dpr=1 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:40:21  [brave.exe] 折疊車 酷澎 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:40:27  [brave.exe] tw.coupang.com/srp/折疊推車 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:40:28  [brave.exe] 線上購買 折疊推車 - 2026年11月 特惠及推薦商品 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  rul3w84[ENTER]
+  [ENTER]
+
+--- WINDOW  2026/11/29 17:40:38  [brave.exe] tw.coupang.com/search?component=&q=腳踏車&traceId=mx1nf9m4&channel=user - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:40:38  [brave.exe] 線上購買 腳踏車 - 2026年11月 特惠及推薦商品 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:40:44  [brave.exe] 未命名 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:40:45  [brave.exe] 線上購買 腳踏車 - 2026年11月 特惠及推薦商品 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:40:52  [brave.exe] Viccabe 20吋山地摺疊腳踏車，青少年男女適用折疊自行車, 黑红色+后座+折叠【..., 1個 - 優惠推薦 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:40:59  [brave.exe] 線上購買 腳踏車 - 2026年11月 特惠及推薦商品 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:41:00  [brave.exe] 新分頁 - Brave
+----------------------------------------------------------------------------
+  165gp el  rul3w48[Bk][Bk]w84tk hjp4gj4[ENTER]
+  [ENTER]
+
+--- WINDOW  2026/11/29 17:41:14  [brave.exe] google.com/search?q=165身高+腳踏車吋數&oq=165身高+腳踏車吋數&sourceid=chrome&ie=UTF-8 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:41:15  [brave.exe] 165身高 腳踏車吋數 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:41:29  [brave.exe] mathewbike.com/bike-size/ - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:41:30  [brave.exe] 腳踏車尺寸對應身高表：合適的單車騎乘安全又舒適 | 馬修單車 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:42:01  [brave.exe] 165身高 腳踏車吋數 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:42:17  [brave.exe] 收件匣 (25,139) - south830325@gmail.com - Gmail - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:42:17  [brave.exe] 線上購買 腳踏車 - 2026年11月 特惠及推薦商品 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:42:33  [brave.exe] 未命名 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:42:35  [brave.exe] 線上購買 腳踏車 - 2026年11月 特惠及推薦商品 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:42:41  [brave.exe] TUSHANG 成人折叠山地車 雙避震軟尾變速越野公路車, 26寸21速 - 日常通勤, 单速专用 - 優惠推薦 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:42:57  [brave.exe] 165身高 腳踏車吋數 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:43:20  [brave.exe] TUSHANG 成人折叠山地車 雙避震軟尾變速越野公路車, 26寸21速 - 日常通勤, 单速专用 - 優惠推薦 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:43:36  [brave.exe] 165身高 腳踏車吋數 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:43:37  [brave.exe] 線上購買 腳踏車 - 2026年11月 特惠及推薦商品 | Coupang 酷澎 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  x.4wu0 [ENTER]
+  [ENTER]
+
+--- WINDOW  2026/11/29 17:44:51  [brave.exe] google.com/search?q=露天&oq=露天&sourceid=chrome&ie=UTF-8 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:44:52  [brave.exe] 露天 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:44:53  [brave.exe] ruten.com.tw - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:44:54  [brave.exe] 165身高 腳踏車吋數 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:44:55  [brave.exe] 露天市集 | 全台最大的網路購物市集 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  rul3w84tk [ENTER]
+  [ENTER]
+
+--- WINDOW  2026/11/29 17:45:01  [brave.exe] ruten.com.tw/search/腳踏車/ - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:45:01  [brave.exe] 露天市集 | 全台最大的網路購物市集 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:45:01  [brave.exe] 腳踏車 - 人氣推薦 - 2026年11月 | 露天市集 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:45:24  [brave.exe] ruten.com.tw/item/22642943093745/ - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:45:25  [brave.exe] 二手捷安特15段變速腳踏車 | 露天市集 | 全台最大的網路購物市集 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:45:35  [brave.exe] 腳踏車 - 人氣推薦 - 2026年11月 | 露天市集 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  3500
+  [LMB]
+  2400
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:46:55  [brave.exe] ruten.com.tw/item/22422635940234/ - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:46:55  [brave.exe] 【公司貨】腳踏車 山地自行車 越野彎把公路車 登山車 死飛自行車 單車 公路賽山地車 變速死飛 單車 超輕公路賽車 | 露天市集 | 全台最大的網路購物市集 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:48:42  [brave.exe] (1) Facebook - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:49:05  [brave.exe] 腳踏車 - YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:49:08  [brave.exe] YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/29 17:49:38  [brave.exe] 台積電因應輝達要求，將投入 3D DRAM 製造！？#shorts - YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/29 17:50:08  [brave.exe] YouTube - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:50:16  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:50:16  [chrome.exe] 新分頁 - Google Chrome
+----------------------------------------------------------------------------
+  ro[ENTER]
+
+--- WINDOW  2026/11/29 17:50:19  [chrome.exe] ro-survivors.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/29 17:50:19  [chrome.exe] RO Survivors⁠‌‌‌‌​​​‌‌​​​‌​‌​​​​​‌​‌​‌​‌​‌‌​​⁠ · Free Ragnarok Online–inspired survivors game in your browser - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  sd 
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sssss dddwaaaaaawdssswadssssssssssdswaassssssssbs
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  dwaswdsb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  dwaswddddddssssssawdb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  awsddddwwwwwwaaaaaaaaaaaaaasddddwab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sdaawddddddddddddddsswwwab
+  [LMB]
+  [LMB]
+  [LMB]
+  awsadasdwddddddddddddasasssdsdddddddddddddddddwwwwwwwwwwwwasssssssssssdddddddddddddddddddddddddwwwwwwwwwwawassssssssssssssb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sdwwwwwwwwwwwasdawdswwaaasssssssssssddddddddddddddddddddddswwwwdaaaaawssssssssssssb
+  [LMB]
+  [LMB]
+  [LMB]
+  asdssssswwaaaaaaaasaawwsdb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  dsssswasdddddddddddddddwwaaaaaaaaaaaaaaaaaaaaaasssssssssssdddddsawdwwwwwwaaawsb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sdddadwswwwaaaaaawsaab
+  [LMB]
+  [LMB]
+  sssssssssd
+  [LMB]
+  [LMB]
+  asdddddddssssssssssssswwwwwwaaaaaaaaawwwwdasb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  awwdwsssssssssssssssssssssssssaswwwwwsdawwwwwaaddddddddddddddddwsssssssssssssdddddab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  aswwwwwww
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Esc]sddddddddddddddddwiwddddddddd [Esc]saaaaaaasw 
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sdaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawdsssssssssssssssssssssssssssssswwwwwwwdwaaaaaaaaaaaaaaaassssssssssssssssssssdddddddwassssssssssssssssddddddddddddddddddddddwwwwwwwwwwwwwwdwdb
+  [LMB]
+  aaaaaaaaaaaaaaaaaaaaaaaaaa
+  [LMB]
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaawsddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddawdaaaaaaaaaawssssssssdsssssssaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwdwdddddddddddddddddddddddddddddddddddddddsssssssssssssasaaawab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  waaaaaaaaaaaaaaaaaaaaaaaaaaaawwddddddddddsssssssssssaaaaaaaaaaaawdsssssssssssssssssssswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwdwb
+  [LMB]
+  [LMB]
+  [LMB]
+  dwaaaaaaaaaaaaaaaaaaaaaaadsssssssssssssssssssssssssssssssssssasaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawadddddawwwwwwwwwwwwwwwwwsdaaaaaaaaaaaaaaaadddddddwwwb
+  [LMB]
+  [LMB]
+  www
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
