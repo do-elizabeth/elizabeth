@@ -1,0 +1,548 @@
+﻿  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Esc]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:51:28  [EXCEL.exe] 115年梁祐家11B .xlsx - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:51:41  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:51:44  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:51:44  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:51:45  [EXCEL.exe] 115年梁祐家04B.xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:51:49  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:51:53  [explorer.exe] 付過
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:51:54  [explorer.exe] 114年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:51:55  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:51:55  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:51:56  [EXCEL.exe] 114年梁祐家09B.xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:05  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:06  [explorer.exe] 114年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:07  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:07  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:08  [EXCEL.exe] 114年梁祐家07B.xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:11  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:11  [explorer.exe] 114年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:13  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:13  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:14  [EXCEL.exe] 114年梁祐家12A.xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:32  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:32  [explorer.exe] 114年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:36  [explorer.exe] 付過
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:38  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:52:40  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:41  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:52:41  [EXCEL.exe] 115年梁祐家11B .xlsx - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  2000
+  [LMB]
+  3f4f5f6f7f
+  [LMB]
+  ,[<-][Bk]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:18  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:22  [explorer.exe] 付過
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:23  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:25  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:53:25  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:53:26  [EXCEL.exe] 115年梁祐家09A .xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:27  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:53:27  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:29  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:53:29  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:53:29  [EXCEL.exe] 115年梁祐家07B.xlsx - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:42  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:44  [explorer.exe] 付過
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:45  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:53:48  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:53:48  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:53:48  [EXCEL.exe] 115年梁祐家11B .xlsx - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]
+  [Clipboard]
+  高鐵票
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:05  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:06  [EXCEL.exe] 115年梁祐家11B .xlsx - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:06  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:09  [explorer.exe] 付過
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:10  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:13  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:13  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:14  [EXCEL.exe] 115年梁祐家08A .xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:16  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:16  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:18  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:18  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:19  [EXCEL.exe] 115年梁祐家04A.xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:23  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:23  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:26  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:26  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:27  [EXCEL.exe] 115年梁祐家08A .xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:28  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:28  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:30  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:30  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:30  [EXCEL.exe] 115年梁祐家08B .xlsx - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:32  [explorer.exe] 115年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:34  [explorer.exe] 付過
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:35  [explorer.exe] 114年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:39  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:39  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:40  [EXCEL.exe] 114年梁祐家09A.xlsx  [受保護的檢視] - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:45  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:45  [explorer.exe] 114年
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:48  [explorer.exe] 付過
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:49  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:54:51  [EXCEL.exe] 正在開啟 - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:51  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:54:51  [EXCEL.exe] 115年梁祐家11B .xlsx - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  w[Bk]103ful62l4w96s06[ENTER]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  x96cjo6[ENTER]
+  [LMB]
+  1320
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  =x2
+
+--- WINDOW  2026/11/30 19:55:49  [EXCEL.exe] Microsoft Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:55:52  [EXCEL.exe] 115年梁祐家11B .xlsx - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  2640
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/11/30 19:56:56  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:56:58  [explorer.exe] Program Manager
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:56:58  [LineLauncher.exe] Banner
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:57:04  [dwm.exe] Banner (沒有回應)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:57:04  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:57:05  [LINE.exe] LINE
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:57:11  [explorer.exe] EXCEL區
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:57:12  [LINE.exe] LINE
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 19:57:19  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 19:57:19  [LINE.exe] LINE
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/11/30 20:38:46  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 20:38:46  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 20:38:46  [chrome.exe] 新分頁 - Google Chrome
+----------------------------------------------------------------------------
+  ro
+  [LMB]
+
+--- WINDOW  2026/11/30 20:38:50  [chrome.exe] ro-survivors.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/11/30 20:38:51  [chrome.exe] RO Survivors⁠‌‌‌​​‌​​‌​​​​​​‌‌‌​​​​​​​‌​​‌​​‌⁠ · Free Ragnarok Online–inspired survivors game in your browser - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  sdd 
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sssssasaaaaadddddawwawdadadssaaaaaaaaaadwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaasdddddddddddddddddddddddddddddddwwwwwwwwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  wdwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaadsssssssssssssssssssssssssssssssssdsb
+  [LMB]
+  [LMB]
+  [LMB]
+  dswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasb
+  [LMB]
+  ssssddddddddsssssssssssssssssssssssssssssssssssswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawb
+  [LMB]
+  dwwwwwwwwwwwwaaaassssssssssssssssssssssssssssssssssssdawassssssdddddddddddddddddddddddddddb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  ssa
+  [LMB]
+  ss
+  [LMB]
+  ssssssss
+  [LMB]
+  dsddddddddddddddddddddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwawaaaaaaaab
+  [LMB]
+  waadddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwssssssssssssssssssssssssssssssssssssssssaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  awwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwdwdddddddddddddddddddddddddddddddddddddddddddddddddddsdddddddddddddaaaaaaab
+  [LMB]
+  s
+  [LMB]
+  saaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwddddddddddddddddddddddddddddddddddddddssssssssssssssssssssssssssssaab
+  [LMB]
+  [LMB]
+  s
+  [LMB]
+  [LMB]
+  ssssaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwddddddddddddddddddddddddddddddddddddddddddddssssssssssssddddddddddddddddddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaddddddddddddddswssddddddddddddddddddaaaaaaaaaaaaab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  asssssswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaddddddddddddddddddddddddddddddddddddddddddddsssssssssssssssssssssssssssssssssssssssssssssaaaaaaaaasssssssssssssssssssssswb
+  [LMB]
+  [LMB]
+  a
+  [LMB]
+  aaaaaaaaaaaaaa
+  [LMB]
+  aw
+  [LMB]
+  aaaaaaawwwwwwwwwwwwwwwwwwwwwwwb
+  [LMB]
+  wddddddddddddddddddddddddddddddddddddddddddddsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssasaaaaaaaaaaaaaaaaaaaaaaaaaaab
+  [LMB]
+  aaaaaaaaaaaaaaaaaaaaawwwwsssssssssssssssssssssssssssssssssssssbasdaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwddddddddddddddddddddddddddddddddddddddddddddddddddsssssssssssssssssssssssssssssssssddddddddddddddddddddddddddddddddddddddddddwb
+  [LMB]
+  [LMB]
+  d
+  [LMB]
+  dwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssdsdddddddddddddddddddddddddddddddwwwwwwwwwwbw
+  [LMB]
+  [LMB]
+  [LMB]
+  wdaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssssssssssssssssssssdddddddddddddddddddsaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwdwdddddddddddddddddddddddddddddddddddddddwssssssssssssssssssssssssssssssssssdwwwwwwwwwwwwwwwwwwwwwwwwdb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  dwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssssssssssssssssswwwwwwwwwwwwwssssssssssssbs
+  [LMB]
+  [LMB]
+  as
+  [LMB]
+  asssssssssssssdddddddddddddddddddddddddddddssssssssssssswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssssssssssssssssssssssssssdsdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwssssssssssssssssssaadddddddb
+  [LMB]
+  [LMB]
+  [LMB]
+  sdddddddddd
+  [LMB]
+  sdswwwsaddddddddddddddddddddddddddwwwwwwwwwsdwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssadddddddddddddddddddddddddddddddddddddddb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  ddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwdwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaswsssssssssssssssssssssssssssssssb
+  [LMB]
+  [LMB]
+  [LMB]
+  saaaaaaaddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwab
+  [LMB]
+  dwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssssssssssssssssssdsdddddddddssssssssssssssssssssssssssssssssssaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaddddddddddddddddddddddddddwwwwdddssssssssssssssssssssssssssssssssssssssaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  saaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwb
+  [LMB]
+  wwwwwwwwwwwwwwwwwww
+  [LMB]
+  wadddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddssssssssssssdddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddwwwsswddwsdaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwadswwsssssssssssssssssssssssssssssddddddddddddddddddddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwssssswb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  a
+  [LMB]
+  [LMB]
+  aaa
+  [LMB]
+  aaaaaaaaaw
+  [LMB]
+  wawdaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddswwwwwddddddddddddddddddddddddddddddaddddddaaaaaaaad
+  [LMB]
+  [LMB]
