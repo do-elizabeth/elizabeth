@@ -1,0 +1,721 @@
+﻿
+--- WINDOW  2026/12/02 07:30:47  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 07:30:47  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 07:30:48  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 07:30:48  [SearchApp.exe] 搜尋
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 07:30:49  [StartMenuExperienceHost.exe] 開始
+----------------------------------------------------------------------------
+  [LMB]
+
+================================================================================
+ SESSION START  2026/12/02 17:19:20
+================================================================================
+
+
+--- WINDOW  2026/12/02 17:19:20  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 17:19:36  [brave.exe] Facebook - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:19:39  [Grass.exe] Grass
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:19:43  [EADesktop.exe] EADesktop
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:19:43  [EADesktop.exe] EA
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:00  [Overwolf.exe] Overwolf Quick Launcher
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:09  [EADesktop.exe] EA
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:09  [Overwolf.exe] Overwolf Quick Launcher
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:10  [Lark.exe] Lark
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:10  [Overwolf.exe] Overwolf Quick Launcher
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:11  [brave.exe] 收件匣 (25,160) - south830325@gmail.com - Gmail - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 17:20:15  [brave.exe] Facebook - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:47  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:47  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:48  [chrome.exe] 新分頁 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  ro
+  [LMB]
+
+--- WINDOW  2026/12/02 17:20:55  [chrome.exe] ro-survivors.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:55  [chrome.exe] RO Survivors⁠‌‌​​‌‌​‌​‌‌‌‌‌‌​​‌‌​‌‌‌‌‌‌​​​​‌‌⁠ · Free Ragnarok Online–inspired survivors game in your browser - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:20:58  [chrome.exe] RO Survivors⁠​​‌​​‌​​​‌​​‌‌‌‌‌​‌​‌​‌‌‌‌​‌‌‌‌‌⁠ · Free Ragnarok Online–inspired survivors game in your browser - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  asa 
+  [LMB]
+  [LMB]
+  [Esc]dsdwa 
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+   
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  saaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawdddddddddddddddddddddddddddddddddddddssssssdwssssssssssssssssssssdsdddddwawasssssssssssssssdddddddddddddddwadssssasaaaaaaaaaaaab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sawwwwwwwwwddddsswaawwwwwwwwwwwwwwwwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  a
+  [LMB]
+  waaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdssssssssssddddddwwwwwwwwwwwwwwwwwawssssssaswdsdddddddddddddddddddwwwwwwwwdaaaaaaaaaaaasssssssssdab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sdddwwwddddddddddaaaaaaaaaaassssaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwasssssssssssssssaaaaadddddddddddddddddddddddddddddddddsssssssssssssssssswwwwwwwwwwwwwwwwwwwwwwwb
+  [LMB]
+  wwwwwwwwwwwwwwwwwwwww
+  [LMB]
+  wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssb
+
+--- WINDOW  2026/12/02 17:24:37  [ShellExperienceHost.exe] 新通知
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:24:37  [chrome.exe] RO Survivors⁠​​‌​​‌​​​‌​​‌‌‌‌‌​‌​‌​‌‌‌‌​‌‌‌‌‌⁠ · Free Ragnarok Online–inspired survivors game in your browser - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  s
+  [LMB]
+  [LMB]
+  aasdsaddddddddddddddddddddddddddddddddddddddddddswwwaaaaaaaaawb
+  [LMB]
+  [LMB]
+  [LMB]
+  aaaaassssssssssssssssasdddddddswwwwwwwwwwwwwwwwwwwwwaaawssssssssssssssssssssssb
+  [LMB]
+  [LMB]
+  asddddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaasssssssawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwsaaaaaaaaaaaaaaasssssssssssssssssasaaaaaaaaaaaaaaaaaaadddddddddddddddddddddddddddddddddddddddddddddsssssssssssswwwwwwwwwwwwwawaab
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  waaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssssssssb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sadddddddddddddwwwwwwwwwwwwwwwwwwaaaaaswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwsb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  a
+  [LMB]
+  [LMB]
+  aaaaaaawsssssssssssssasadddddddddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaasssssssssssssssssssssssssssssssssssssssssssssssssssssdddddddddddddddddddddddddddddddddswwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaadwassb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  as
+  [LMB]
+  assssssssdddssswwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdssssssssssssssssssssssaaaaaaaaaaaaaaaaaaaaaaassb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  asdaaaaaaaaaaaaaaaawwwwwwwwwwwwwwdaww
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Esc]dsdsdw 
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 17:29:53  [powershell.exe] C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:29:55  [chrome.exe] RO Survivors⁠​​‌​​‌​​​‌​​‌‌‌‌‌​‌​‌​‌‌‌‌​‌‌‌‌‌⁠ · Free Ragnarok Online–inspired survivors game in your browser - Google Chrome
+----------------------------------------------------------------------------
+  [Esc]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Esc]saaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssss s
+  [LMB]
+  as
+  [LMB]
+
+--- WINDOW  2026/12/02 17:30:15  [powershell.exe] C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+  [Esc][Esc]
+
+--- WINDOW  2026/12/02 17:30:17  [chrome.exe] RO Survivors⁠​​‌​​‌​​​‌​​‌‌‌‌‌​‌​‌​‌‌‌‌​‌‌‌‌‌⁠ · Free Ragnarok Online–inspired survivors game in your browser - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Esc]sawwwwwwwwwwwwwwd 
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  saaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwswwwwwwwwwwwadddddddddddddddddddddddddddddddddddddddddddwwsawwwwwwwwwddddddddsssssssssssssssaaaaaaaaaaaaaaaaaaaawwwddddddddddddddddddddddddb
+  [LMB]
+  sssssddddd
+  [LMB]
+  sssssssds
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  wdssssssssssssssssdsdddddddddddddddddddawwwwwwwwwwwwwwwwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  www
+  [LMB]
+  [LMB]
+  wwwwwwwwwwwwwwwwwasssssssssssddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaassssssssssssssssssssssssssssssssssssssssssssssssddddddddddddddddddddddddddddddaaaaaaawwwwwwwwwwwwdwb
+  [LMB]
+  wd
+  [LMB]
+  [LMB]
+  [LMB]
+  dddddddddddddddddddddddddddddddwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssdsddddddddddddddddddddddddddddawdsddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaasddddawwwwwwwwwwadb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  a
+  [LMB]
+  asssssdsawwwwwwdddddddddddddddddddddddddddddddddddddddddsssssssssssssssssssssssssssssssssssssssaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  a
+  [LMB]
+  aawddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddssssssssssssssssssssssaaaaaaaddddddwb
+  [LMB]
+  wddddddddd
+  [LMB]
+  wddddddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssssssssssdsdddddddddddddddddddddddddddddddddddddaaaaaaaaaaasddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaawwwwwwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  waaaasssssaddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  dddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssssssssssssssssssddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaawwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwsb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  aaaaaaaaaaaaaaa
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  assssssssssssssssssssssssssssssddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaswwwwwwwwwwwwwwwwwwssssssssssssssssssssssssssssssssssssssssssssssssssssssssssdb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  asdddddddddssssssssssssssssssssssssssssswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssssssssssssssswasnab
+  [LMB]
+  as
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  sssssssssdsdddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwsssssssssssssssssssssssssssssssssssb
+  [LMB]
+  [LMB]
+  asdwaaawwwwwwwwwwwwwwwwwwwwwawssddddddddddddddddddddddddadddddddwwwwwwwwwwwwwwwddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssbs
+  [LMB]
+  [LMB]
+  [LMB]
+  aaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssdsdddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaawwb
+  [LMB]
+  [LMB]
+  [LMB]
+  aaaaaaa
+  [LMB]
+  aa
+  [LMB]
+  aaaaaaaaaaassdaadddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawaaassssssssssssssaddddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssaaaab
+  [LMB]
+  ssssssssss
+  [LMB]
+  [LMB]
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  [LMB]
+  [LMB]
+  asddddswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssssssssssssssaaaaaaaaaaadddddddddddddwswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwwwssssssssssssssssssssssssssssssssssssssssssssssssdssssssssssswwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssbs
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  asssdddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaaaaaaaaaaaaaaaaaasssssssssssaaaaaaaaaaaaaaaaaaaaaddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaawwwwwwwwsssssssssasaaaaaaaaaaaaaaaaaaaddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  wdddddddddddddddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassssssssssssaaddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaassssssssssssssssssddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssssssddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  waswsssssssssssssssssssssssssssssdddddddddddddddddddddddddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssddddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssssssssssssdsssssssssddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  aaaaaaaaaaaawwsssssssssssssssssssssdsddddddddddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaassssswwwwwwwwwwwwwsssssssssssssssssssssssssssssssssddddddddddddddddddddddddddddddddddddddddddddddddddddswwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaawwwwsssadddddddddddddddb
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  wddddddddddddddddddddddddwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwawaaaaaaaaaaaaaaaaaaaaaaaaaaaaasssssssssssssssssssssssssssssssssssas
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Esc]sdddddddddddddddddddddddddddddddddsw 
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 17:44:14  [brave.exe] Facebook - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 17:44:47  [brave.exe] 收件匣 (25,160) - south830325@gmail.com - Gmail - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 17:44:49  [brave.exe] YouTube - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:44:50  [brave.exe] (4) YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 17:45:03  [brave.exe] (4) 閉門拷問"超過12小時"!黃仁勳走出會議室"表情藏玄機"!? 內部實況曝:送5盒披薩進場!川普開嗆挺到底"急喊放人"! - YouTube - Brave
+----------------------------------------------------------------------------
+  [->][->][->][->][->][->][->][->][->][->][->][->]
+  [LMB]
+
+--- WINDOW  2026/12/02 17:47:37  [brave.exe] (4) YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 17:52:42  [brave.exe] (4) 閉門拷問"超過12小時"!黃仁勳走出會議室"表情藏玄機"!? 內部實況曝:送5盒披薩進場!川普開嗆挺到底"急喊放人"! - YouTube - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:52:43  [brave.exe] (4) LE SSERAFIM (르세라핌) 'Made My Night' OFFICIAL PERFORMANCE FILM @ THE LOBBY - YouTube - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:52:53  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:52:53  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:52:53  [ShellExperienceHost.exe] 音量控制
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:52:54  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:52:56  [brave.exe] (4) LE SSERAFIM (르세라핌) 'Made My Night' OFFICIAL PERFORMANCE FILM @ THE LOBBY - YouTube - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:55:03  [brave.exe] (4) T-ARA[티아라] "NUMBER NINE [넘버나인]" M/V - YouTube - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 17:59:00  [brave.exe] (4) A2O LITE 'NEON' Official Video - YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 17:59:12  [brave.exe] 收件匣 (25,160) - south830325@gmail.com - Gmail - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 17:59:13  [brave.exe] (4) YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 18:02:14  [brave.exe] (4) A2O LITE 'NEON' Official Video - YouTube - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 18:02:16  [brave.exe] (4) 滅了數學，現在輪到物理了？| 科學漫談 | Linvo說宇宙 - YouTube - Brave
+----------------------------------------------------------------------------
+  [->][->][->][->]
+  [LMB]
+
+--- WINDOW  2026/12/02 18:03:15  [brave.exe] 滅了數學，現在輪到物理了？| 科學漫談 | Linvo說宇宙 - YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [->]
+  [LMB]
+
+--- WINDOW  2026/12/02 18:09:29  [brave.exe] YouTube - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:28:06  [brave.exe] Google 翻譯 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:28:07  [brave.exe] 新分頁 - Brave
+----------------------------------------------------------------------------
+  tl t8 [Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk]tl tk ao6283z; vu;42/ [ENTER]
+  [ENTER]
+
+--- WINDOW  2026/12/02 19:28:17  [brave.exe] google.com/search?q=超車沒打方向燈&oq=超車沒打方向燈&sourceid=chrome&ie=UTF-8 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:28:19  [brave.exe] 超車沒打方向燈 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:28:40  [brave.exe] threads.com/@jian9238_v60/post/DOUzbvHE-SA/超車有打方向燈還被檢舉未打方向燈照片都那麼明顯了圖左到原車到還有方向燈亮著還要去申訴有夠累?hl=zh-tw - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:28:41  [brave.exe] 超車有打方向燈還被檢舉未打方向燈🙄 照片都那麼明顯了 圖左到原車到還有方向燈亮著.. 還要去申訴有夠累 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 19:29:51  [brave.exe] 超車沒打方向燈 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:29:58  [brave.exe] 168.motc.gov.tw/theme/news/post/1911011450759 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:29:58  [brave.exe] 轉彎、變換車道未打方向燈、未依規定使用燈光 加重處罰最高1200至3600元 | 交通新聞| 168交通安全入口網 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:30:00  [brave.exe] 超車沒打方向燈 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:30:12  [brave.exe] google.com/search?sca_esv=cc42c05a28e88dd1&udm=vids&sxsrf=AKL5yDiU36stzeqPVWddSKV59L7pKSyoTQ:1796210898440&q=超車沒打方向燈&sa=X&ved=2ahUKEwiswauEz7SYAxUxgK8BHSWqE4kQ8ccDKAJ6BAggEAU&biw=2560&bih=1323&dpr=1 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:30:13  [brave.exe] 超車沒打方向燈 - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:30:20  [brave.exe] threads.com/@yanglong5186/post/DE2LRxbTMsv - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:30:21  [brave.exe] 檢舉過超車不當，但不成立 後來我打去跟警察詢問 如果對方要過來我車道 要到我右前方 在我看的到他的情況下打方向燈 我再做讓道或是後續的動作 他也說對 沒錯 影片情況是他在我後面沒打方向燈 直接切到我這邊車道上 分局是說因為多車道 所以超車這條不成立 那如果再遇到這種情況 要檢舉哪條才對🤔 - Brave
+----------------------------------------------------------------------------
+                                                                                                                                                                                                                                                                                                                                                                                         
+================================================================================
+ SESSION START  2026/12/02 19:32:00
+================================================================================
+
+
+--- WINDOW  2026/12/02 19:32:00  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:32:20  [Discord.exe] Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:32:20  [Discord.exe] - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:32:20  [Grass.exe] Grass
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:32:23  [EADesktop.exe] EADesktop
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:32:24  [EADesktop.exe] EA
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:32:37  [Overwolf.exe] Overwolf Quick Launcher
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:33:36  [EADesktop.exe] EA
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:33:36  [Overwolf.exe] Overwolf Quick Launcher
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:33:37  [Lark.exe] Lark
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:33:37  [Overwolf.exe] Overwolf Quick Launcher
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:33:38  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:33:39  [brave.exe] 你要還原網頁嗎？
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:33:39  [brave.exe] 新分頁 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  t[Bk][Bk]rul wj/6jo6ej [Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk]rul wj/ jo6ejo  2l404//[ENTER]
+  [ENTER]
+
+--- WINDOW  2026/12/02 19:33:55  [brave.exe] google.com/search?q=交通違規+到案%3F%3F&oq=交通違規+到案%3F%3F&sourceid=chrome&ie=UTF-8 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:33:56  [brave.exe] 交通違規 到案?? - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 19:35:09  [brave.exe] facebook.com/myhmv/posts/收到罰單先別急4大重點先看清如果收到-舉發違反道路交通管理事件通知單罰單先別急著去繳費先看清楚罰單上記載的資訊以下提供4大重點說明請搭配圖片使用1%EF%B8%8F⃣首先判別欄/1144148921089977/ - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:35:10  [brave.exe] 新竹區監理所 - 😤收到罰單先別急，4大重點先看清🧐 如果收到... - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:35:11  [brave.exe] 新竹區監理所 - 😤收到罰單先別急，4大重點先看清🧐 如果收到... | Facebook - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:35:11  [brave.exe] (1) 新竹區監理所 - 😤收到罰單先別急，4大重點先看清🧐 如果收到... | Facebook - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:35:20  [brave.exe] (1) Facebook - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:35:22  [brave.exe] 新分頁 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 19:35:24  [brave.exe] google.com/search?q=交通違規+到案%3F%3F&oq=&sourceid=chrome&ie=UTF-8 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:35:25  [brave.exe] 交通違規 到案?? - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 19:35:39  [brave.exe] tad.ntpc.gov.tw/WebPage.aspx?entry=182 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:35:40  [brave.exe] 新北市政府交通事件裁決處-申訴應到案處所 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 19:35:59  [brave.exe] 交通違規 到案?? - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 19:36:11  [brave.exe] law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080029 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:36:12  [brave.exe] 違反道路交通管理事件統一裁罰基準及處理細則-全國法規資料庫 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:36:15  [brave.exe] 交通違規 到案?? - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:36:24  [brave.exe] 168.motc.gov.tw/theme/news/post/2211102300008 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:36:25  [brave.exe] 車主收到罰單但非實際駕駛人 歸責懶人包報你知 | 交通新聞| 168交通安全入口網 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:36:31  [brave.exe] 交通違規 到案?? - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/02 19:36:33  [brave.exe] 你要還原網頁嗎？
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:36:33  [brave.exe] 交通違規 到案?? - Google 搜尋 - Brave
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/02 19:36:45  [brave.exe] 未命名 - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:36:45  [brave.exe] tad.tycg.gov.tw/PeopleUse/Description?type=TrafficViolationComplaint - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/02 19:36:46  [brave.exe] 本市交通違規申訴申請注意事項 - 桃園市政府交通事件裁決處 - Brave
+----------------------------------------------------------------------------
