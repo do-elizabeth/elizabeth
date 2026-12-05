@@ -1,0 +1,2786 @@
+﻿
+--- WINDOW  2026/12/05 10:51:01  [WindowsTerminal.exe] Windows Terminal
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:51:01  [WindowsTerminal.exe] Terminal
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:51:01  [WindowsTerminal.exe] C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:51:01  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  hoq ro[Bk][Bk][Bk][Bk]q [Bk][Bk]w to add 1 pdf file on excel;[Bk]l[ENTER]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:07  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:54:08  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:14  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:20  [EXCEL.exe] Object
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:22  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:26  [EXCEL.exe] Object
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:33  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:47  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:54:47  [Acrobat.exe] Select File to Open
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:54:53  [Acrobat.exe] Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:54:53  [Acrobat.exe] LiT_Trading_System_Tieng_Viet.pdf - Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:54:55  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:54:55  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:55:02  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:55:05  [Acrobat.exe] LiT_Trading_System_Tieng_Viet.pdf - Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:55:08  [Acrobat.exe] Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:55:08  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:55:24  [EXCEL.exe] Object
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:55:28  [EXCEL.exe] Browse
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:55:38  [EXCEL.exe] Object
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:55:40  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+   
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  e
+
+--- WINDOW  2026/12/05 10:57:18  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:19  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:19  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:19  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:57:22  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:23  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:24  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:57:28  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:29  [Acrobat.exe] Acrobat Document - Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:30  [Acrobat.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:30  [Acrobat.exe] Acrobat Document - Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:57:33  [Acrobat.exe] Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:33  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [Bk]
+
+--- WINDOW  2026/12/05 10:57:51  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:57:54  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  c .
+
+--- WINDOW  2026/12/05 10:58:07  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:58:10  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:58:39  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:58:39  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:58:44  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:58:44  [Discord.exe] Friends - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:58:44  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:58:46  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:58:46  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:58:50  [explorer.exe] Downloads - File Explorer
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:58:53  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+  [ENTER]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:58:58  [Discord.exe] Friends - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:01  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:07  [explorer.exe] Downloads - File Explorer
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:07  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:07  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:08  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:08  [chrome.exe] Inbox (1) - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:08  [WindowsTerminal.exe] Windows Terminal
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:08  [WindowsTerminal.exe] Terminal
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:08  [WindowsTerminal.exe] C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:08  [chrome.exe] Inbox (1) - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:09  [chrome.exe] The University of British Columbia is hiring a Research Associate - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:10  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:10  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:14  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:14  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:16  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:16  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:17  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:18  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:20  [chrome.exe] Your order is ready to be shipped! - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:23  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:26  [chrome.exe] Your order is ready to be shipped! - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:29  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:33  [chrome.exe] Payment Invoice - Action Required - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:35  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:36  [chrome.exe] m.17track.net/en/ - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:36  [chrome.exe] | 17TRACK - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:36  [chrome.exe] Payment Invoice - Action Required - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:39  [chrome.exe] 17TRACK - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:41  [chrome.exe] Payment Invoice - Action Required - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Ctrl]c
+  [Clipboard]
+  TDT0000439324CN
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:46  [chrome.exe] 17TRACK - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]v
+  [LMB]
+  [Ctrl]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v
+  [LMB]
+
+--- WINDOW  2026/12/05 10:59:50  [chrome.exe] m.17track.net/en/track-details?nums=TDT0000439324CN - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:50  [chrome.exe] | 17TRACK - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 10:59:50  [chrome.exe] Parcel information - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:01  [chrome.exe] Help - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:09  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:00:10  [chrome.exe] My parcel is "In Transit" for quite a while. What's the exact location? | 17TRACK - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:25  [chrome.exe] Help - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:30  [chrome.exe] Parcel information - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:35  [chrome.exe] Payment Invoice - Action Required - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:36  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:00:36  [chrome.exe] Parcel information - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:38  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:39  [chrome.exe] Parcel information - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:47  [chrome.exe] Translating…
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:00:48  [chrome.exe] Translated
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:00:49  [chrome.exe] Translate this page?
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:52  [chrome.exe] Language to translate into
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:00:56  [chrome.exe] Translated
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:01:01  [chrome.exe] Language to translate into
+----------------------------------------------------------------------------
+  [LMB]
+  [Bk]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:01:06  [chrome.exe] Translated
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:01:10  [chrome.exe] Parcel information - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:01:12  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:01:12  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:01:29  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:01:29  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:01:33  [EXCEL.exe] Opening - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:01:33  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:01:33  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:01:39  [EXCEL.exe] Insert Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:02:06  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:02:13  [Acrobat.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:02:13  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:02:14  [Acrobat.exe] LiT_Trading_System_Tieng_Viet.pdf - Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:02:15  [Acrobat.exe] Adobe Acrobat Reader (64-bit)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:02:15  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [Clipboard]
+  LiT
+  
+  [LMB]
+
+--- WINDOW  2026/12/05 11:02:34  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:02:35  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:02:37  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:02:38  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:03:02  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:03:03  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:03:07  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:03:08  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [Clipboard]
+  https://youtu.be/Uh9sWadyLHs
+  
+  [LMB]
+
+--- WINDOW  2026/12/05 11:03:11  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:03:13  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:03:15  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:03:15  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:03:16  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:03:16  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:03:48  [EXCEL.exe] Excel Options
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:04  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:04:05  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:04:05  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  excel dark mode /[ENTER]
+
+--- WINDOW  2026/12/05 11:04:20  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:04:20  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:25  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:26  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:27  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:29  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+
+--- WINDOW  2026/12/05 11:04:48  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:50  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:04:50  [EXCEL.exe] Microsoft Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:52  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [RMB]
+
+--- WINDOW  2026/12/05 11:04:53  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:54  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:04:54  [EXCEL.exe] Microsoft Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:54  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [RMB]
+
+--- WINDOW  2026/12/05 11:04:56  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:04:57  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Clipboard]
+  https://youtu.be/Uh9sWadyLHs
+
+--- WINDOW  2026/12/05 11:05:31  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:05:31  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:05:35  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  v[ENTER]
+
+--- WINDOW  2026/12/05 11:05:38  [chrome.exe] youtube.com/watch?v=Uh9sWadyLHs&feature=youtu.be - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:05:39  [chrome.exe] Copy of 1 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:06:14  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  c[ENTER]
+
+--- WINDOW  2026/12/05 11:06:15  [chrome.exe] chatgpt.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:06:16  [chrome.exe] ChatGPT - Google Chrome
+----------------------------------------------------------------------------
+  i want to hare this [Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk]
+  [RMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:06:27  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  i want to share thi do[Bk][Bk]excel doc to my student [Bk]s but i wa[Bk][Bk]do t[Bk][Bk]nt them to have to full access.[Bk], just be able to see [Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk]cant be leaked op[Bk][Bk]out, how can i do that[ENTER]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:07:40  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:41  [chrome.exe] microsoft.com/en-ca/microsoft-365/onedrive/online-cloud-storage - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:41  [chrome.exe] Personal File Sharing & Cloud Storage | Microsoft OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:07:47  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:48  [chrome.exe] login.live.com/login.srf?wa=wsignin1%2E0&rpsnv=210&ct=1796494007&rver=7%2E5%2E2146%2E0&wp=MBI_SSL&wreply=https%3A%2F%2Fonedrive%2Elive%2Ecom%2F_forms%2Fdefault%2Easpx%3Fapr%3D1&lc=1033&id=250206&guests=1&wsucxt=1&cobrandid=11bd8083-87e0-41b5-bb78-0bc43c8a8e8a&aadredir=1&siwa=1&siwg=1 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:48  [chrome.exe] Continue - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:49  [chrome.exe] Microsoft OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:50  [chrome.exe] Home - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:07:58  [chrome.exe] onedrive.live.com/?v=managestorage&sw=bypassConfig - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:58  [chrome.exe] Microsoft OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:07:59  [chrome.exe] OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:08:06  [chrome.exe] onedrive.live.com/recycle - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:08:06  [chrome.exe] Microsoft OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:08:07  [chrome.exe] OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:08:07  [chrome.exe] Recycle Bin - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:08:21  [chrome.exe] OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:08:22  [chrome.exe] Home - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:08:23  [chrome.exe] Personal File Sharing & Cloud Storage | Microsoft OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:08:23  [chrome.exe] Home - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:08:27  [chrome.exe] Microsoft OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:08:28  [chrome.exe] OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:09:43  [chrome.exe] Screenshot 2026-08-25 125456.png - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:09:46  [chrome.exe] Personal File Sharing & Cloud Storage | Microsoft OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:09:50  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:09:52  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:09:52  [chrome.exe] onedrive.live.com/?utm_source=chatgpt.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:09:53  [chrome.exe] OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:09:54  [chrome.exe] Home - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:09:56  [chrome.exe] My files - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:10:02  [chrome.exe] Attachments - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:10:05  [chrome.exe] My files - OneDrive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:10:22  [chrome.exe] Continue - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:10:27  [chrome.exe] OneDrive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:10:27  [chrome.exe] Sign in - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  pugkid[Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk][Bk]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:10:35  [chrome.exe] appleid.apple.com/auth/authorize?client_id=com.microsoft.Microsoft-Products.Service&scope=email+name&redirect_uri=https://login.live.com/HandleAppleResponse.srf&response_type=code+id_token&response_mode=form_post&access_type=offline&state=422C60F69827777B - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:10:36  [chrome.exe] Sign in to Apple Account - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  2368807833[ENTER]
+  [LMB]
+  pain2003[ENTER]
+  [LMB]
+  419709
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:11:07  [chrome.exe] login.live.com/HandleAppleResponse.srf - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:11:07  [chrome.exe] Continue - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:11:08  [chrome.exe] signup.live.com/signup?mkt=EN-US&sru=https://login.live.com/login.srf%3flc%3d1033%26rver%3d7.5.2146.0%26wreply%3dhttps://onedrive.live.com/_forms/default.aspx%253fapr%253d1%26siwa%3d1%26aadredir%3d1%26cobrandid%3d11bd8083-87e0-41b5-bb78-0bc43c8a8e8a%26rpsnv%3d210%26lc%3d1033%26wsucxt%3d1%26siwg%3d1%26wp%3dMBI_SSL%26guests%3d1%26wa%3dwsignin1.0%26id%3d250206%26mkt%3dEN-US%26uaid%3de4abfba888a5461e9c95137c53898168%26contextid%3d422C60F69827777B%26opid%3d422C60F69827777B%26opidt%3d1796494206%26mssupv%3d1%26cl
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:11:09  [chrome.exe] Verify your email - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:11:49  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:12:11  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:12:17  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:12:17  [chrome.exe] youtube.com/watch?v=Uh9sWadyLHs&feature=youtu.be - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:12:18  [chrome.exe] Copy of 1 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:12:20  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:12:21  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [ENTER]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:13:14  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:13:19  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:13:23  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:13:23  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:13:25  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:13:25  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:13:33  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  add the waterma[Bk][Bk][Bk]ark like that[ENTER]
+
+--- WINDOW  2026/12/05 11:13:48  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:13:48  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:13:54  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:03  [chrome.exe] Parcel information - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:04  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:04  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:20  [chrome.exe] tradingview.com/chart/pOUnDF1W/ - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:14:21  [chrome.exe] Live stock, index, futures, Forex and Bitcoin charts on TradingView - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:22  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:14:23  [chrome.exe] ChatGPT - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:25  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:26  [chrome.exe] d2l.langara.bc.ca/d2l/home - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:14:26  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:29  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:14:29  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:31  [chrome.exe] Sign in to your account - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:47  [chrome.exe] Working... - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:47  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:14:54  [chrome.exe] Homepage - Langara College - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:09  [chrome.exe] Homepage - KINS-2205-M02 - Rsearch Methods in Kinesiology - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:18  [chrome.exe] Group Mini Proposal Instructions - KINS-2205-M02 - Rsearch Methods in Kinesiology - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:21  [chrome.exe] Table of Contents - KINS-2205-M02 - Rsearch Methods in Kinesiology - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:22  [chrome.exe] Course Schedule - KINS-2205-M02 - Rsearch Methods in Kinesiology - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:24  [chrome.exe] KINS 2205 Course Schedule - KINS-2205-M02 - Rsearch Methods in Kinesiology - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:38  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:39  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:41  [chrome.exe] d2l.langara.bc.ca/d2l/home - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:15:41  [chrome.exe] Homepage - Langara College - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:46  [chrome.exe] Homepage - ENGL-1123-026 - Intro to Academic Writing - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:51  [chrome.exe] Big Scary Research Project - ENGL-1123-026 - Intro to Academic Writing - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:55  [chrome.exe] Week 13: Blood Quantum and Final Exam Review - ENGL-1123-026 - Intro to Academic Writing - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:15:57  [chrome.exe] Final Exam Review - ENGL-1123-026 - Intro to Academic Writing - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:16:24  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:16:30  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:16:31  [chrome.exe] youtube.com/watch?v=F-IzlnIuueI&feature=youtu.be - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:16:32  [chrome.exe] htf_draws_and_dol - YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:16:32  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:16:43  [chrome.exe] Save As
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:16:48  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:16:48  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:16:48  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:16:48  [chrome.exe] Save As
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:16:56  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:17:19  [chrome.exe] Final Exam Review - ENGL-1123-026 - Intro to Academic Writing - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:17:40  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:17:47  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:17:47  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:17:50  [EXCEL.exe] Opening - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:17:50  [EXCEL.exe] Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:17:50  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:17:55  [EXCEL.exe] Microsoft Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:17:57  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:18:21  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:18:22  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:18:30  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:18:33  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:18:33  [explorer.exe] Snap Assist
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:18:34  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:18:44  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  dw
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:19:06  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:19:08  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:19:08  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Bk]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  a
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  i[Bk]is[Bk]ai
+  [LMB]
+  [LMB]
+  [LMB]
+  [Clipboard]
+  PRIVATE WASABI'S CASE STUDY | Individual study only. Unauthorized copying or redistribution is prohibited
+  [LMB]
+
+--- WINDOW  2026/12/05 11:21:41  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:21:42  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:21:43  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:21:44  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [Bk]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:22:02  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:22:03  [chrome.exe] youtube.com/watch?v=Uh9sWadyLHs&feature=youtu.be - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:22:04  [chrome.exe] Copy of 1 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:22:04  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:22:07  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:22:07  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:22:14  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:22:14  [chrome.exe] Final Exam Review - ENGL-1123-026 - Intro to Academic Writing - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:22:15  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  for the youtube link, can i make it the icon us[Bk][Bk]instead of showing all the vid soure[Bk]ce[ENTER]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  how to do method 1[ENTER]
+
+--- WINDOW  2026/12/05 11:23:43  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:23:43  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:23:48  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:23:48  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:23:58  [EXCEL.exe] Set Hyperlink ScreenTip
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  s
+  [LMB]
+
+--- WINDOW  2026/12/05 11:24:46  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:24:48  [EXCEL.exe] Set Hyperlink ScreenTip
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:24:52  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:24:53  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:24:56  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:24:57  [chrome.exe] youtube.com/watch?v=Uh9sWadyLHs&feature=youtu.be - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:24:58  [chrome.exe] Copy of 1 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:24:59  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:01  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:03  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:07  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:07  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:09  [EXCEL.exe] Set Hyperlink ScreenTip
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]
+  [Clipboard]
+  Lesson 1
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:13  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:16  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:18  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:18  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:20  [chrome.exe] Protected Highs Lows - YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:20  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:21  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:21  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:23  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:23  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:29  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:31  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:34  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:34  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:51  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:53  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:55  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [RMB]
+
+--- WINDOW  2026/12/05 11:25:55  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:25:57  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:25:57  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [Clipboard]
+  Phase 1 - Lesson 1
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:00  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:01  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:03  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:03  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:07  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:08  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:10  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:10  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:15  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:16  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:17  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:17  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:20  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:22  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:24  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:24  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Clipboard]
+  Phase 2 - Lesson 1
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:34  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:34  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [RMB]
+
+--- WINDOW  2026/12/05 11:26:39  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:39  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:40  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:46  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:47  [chrome.exe] youtube.com/watch?v=3lMYd-nW4zU&feature=youtu.be - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:48  [chrome.exe] 3.Anchors - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:49  [chrome.exe] YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:49  [chrome.exe] 3.Anchors - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:49  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:51  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [RMB]
+
+--- WINDOW  2026/12/05 11:26:51  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:53  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:53  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:26:58  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:26:59  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:01  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:01  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:04  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:05  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:08  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:08  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  v
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:12  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:12  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:15  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:15  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:19  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:21  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:22  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:23  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Clipboard]
+  Phase 3 - Lesson 1
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:29  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:31  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:32  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:32  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:36  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:36  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:38  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:38  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:44  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:45  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:46  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:46  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:49  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:50  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:52  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:52  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:27:56  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:27:58  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:00  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:00  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Clipboard]
+  Phase 4 - Lesson 1
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:06  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:07  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:09  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:09  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:12  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:13  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:15  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:15  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:19  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:20  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:21  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:21  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:25  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:25  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:26  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:27  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:30  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:36  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:39  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:39  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  c
+  [Clipboard]
+  Advanced 1
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:55  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:56  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:28:57  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:28:57  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:01  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:02  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:03  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:03  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:06  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:07  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:08  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:08  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:12  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:13  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:14  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:14  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  v
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:17  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [RMB]
+
+--- WINDOW  2026/12/05 11:29:18  [EXCEL.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:20  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:20  [EXCEL.exe] Edit Hyperlink
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:29:24  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:29:26  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  for the advanced video sheet, add 1 wih and goodf[Bk]luck to your student[ENTER]
+
+--- WINDOW  2026/12/05 11:29:52  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:30:27  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:30:27  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:30:33  [Discord.exe] LIVE | MOTION - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:30:36  [Discord.exe] #🧠│knowledge | MOTION - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:30:38  [Discord.exe] #📝│motion-journals | MOTION - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:31:13  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:31:17  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:31:23  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  u
+  [LMB]
+  ce
+  [LMB]
+  [LMB]
+   
+  [LMB]
+  [LMB]
+  i
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:34:18  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:34:45  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  google dricve[Bk][Bk][Bk]ve[ENTER]
+
+--- WINDOW  2026/12/05 11:34:50  [chrome.exe] google drive - Google Search - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:34:56  [chrome.exe] workspace.google.com/intl/en_ca/products/drive/ - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:34:56  [chrome.exe] Google Drive: Share Files Online with Secure Cloud Storage | Google Workspace - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:34:57  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:34:58  [chrome.exe] drive.google.com/drive/?dmr=1&ec=wgc-drive-globalnav-goto - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:34:59  [chrome.exe] Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:35:00  [chrome.exe] Home - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:35:04  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:35:05  [chrome.exe] drive.google.com/drive/u/1/?ogss=1 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:35:05  [chrome.exe] Google Drive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:35:07  [chrome.exe] Trang chủ - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:35:14  [chrome.exe] Love - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:35:16  [chrome.exe] Mah Baby - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:06  [chrome.exe] Love - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:11  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:13  [chrome.exe] 2n1d - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:16  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:19  [chrome.exe] Housing - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:21  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:29  [chrome.exe] Dev Nguyen Collection - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:56  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:37:59  [chrome.exe] Thư mục không có tiêu đề - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:38:03  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:38:09  [chrome.exe] Dev - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:38:10  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:38:14  [chrome.exe] Cơm tró - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:39:30  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  fa[ENTER]
+
+--- WINDOW  2026/12/05 11:39:32  [chrome.exe] facebook.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:39:32  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  t moi xem lai google drive [ENTER]
+  ;000000bt t thay gi ko[ENTER]
+
+--- WINDOW  2026/12/05 11:39:55  [chrome.exe] Cơm tró - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:39:59  [chrome.exe] bachdz - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:40:02  [chrome.exe] Cơm tró - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:40:05  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:40:09  [chrome.exe] Classroom - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:40:11  [chrome.exe] 🍓🍀 Would you like to🍑 have fun outdoors?💋💙 https://docs.google.com/presentation/d/1k_OW-rOGSG8JWsC3aYfXpnf3Io49k3-eg9bpNRg7LcE/edit - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:40:39  [chrome.exe] Kết quả tìm kiếm - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:40:48  [chrome.exe] 🍓🍀 Would you like to🍑 have fun outdoors?💋💙 https://docs.google.com/presentation/d/1k_OW-rOGSG8JWsC3aYfXpnf3Io49k3-eg9bpNRg7LcE/edit - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]
+  [Clipboard]
+  https://docs.google.com/presentation/d/1k_OW-rOGSG8JWsC3aYfXpnf3Io49k3-eg9bpNRg7LcE/edit
+  c
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:06  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]v[ENTER]
+
+--- WINDOW  2026/12/05 11:41:08  [chrome.exe] docs.google.com/presentation/d/1k_OW-rOGSG8JWsC3aYfXpnf3Io49k3-eg9bpNRg7LcE/edit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:41:08  [chrome.exe] Page Not Found - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:11  [chrome.exe] 🍓🍀 Would you like to🍑 have fun outdoors?💋💙 https://docs.google.com/presentation/d/1k_OW-rOGSG8JWsC3aYfXpnf3Io49k3-eg9bpNRg7LcE/edit - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:14  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:18  [chrome.exe] Học Bạ - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:21  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:27  [chrome.exe] Chem Cup 2019 - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:37  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:39  [chrome.exe] 2n1d - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:46  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:41:54  [chrome.exe] Thùng rác - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:42:00  [chrome.exe] Trang chủ - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:42:09  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:10  [chrome.exe] docs.google.com/spreadsheets/u/1/?ftv=1&usp=drive_web_tmpl&folder=0AECugiTGe8oHUk9PVA - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:10  [chrome.exe] Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:16  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:17  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:19  [EXCEL.exe] LiT_Mastery_by_Wasabii - Excel
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:19  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:20  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:20  [chrome.exe] Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:42:22  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:31  [explorer.exe] Home - File Explorer
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:31  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:33  [chrome.exe] Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:42:35  [chrome.exe] Trang chủ - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:42:51  [chrome.exe] Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:42:53  [chrome.exe] Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:42:53  [chrome.exe] Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:42:58  [chrome.exe] Trang chủ - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:08  [chrome.exe] Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:08  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:18  [chrome.exe] Trang chủ - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:25  [chrome.exe] Open
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:28  [chrome.exe] Trang chủ - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:36  [chrome.exe] Drive của tôi - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:39  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:43:39  [chrome.exe] docs.google.com/spreadsheets/d/1QkvCvhekTuWwBeVk9v7oLYyLP482ocY3/edit?usp=drive_web&ouid=102112245221192955889&rtpof=true - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:43:40  [chrome.exe] Đang tải Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:43:41  [chrome.exe] Translate this page?
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:43:42  [chrome.exe] Đang tải Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:43:43  [chrome.exe] LiT_Mastery_by_Wasabii.xlsx - Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:44:24  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:44:24  [chrome.exe] Home - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:44:26  [chrome.exe] Google Drive: Share Files Online with Secure Cloud Storage | Google Workspace - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:44:27  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:44:34  [chrome.exe] LiT_Mastery_by_Wasabii.xlsx - Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Clipboard]
+  https://docs.google.com/spreadsheets/d/1QkvCvhekTuWwBeVk9v7oLYyLP482ocY3/edit?usp=sharing&ouid=102112245221192955889&rtpof=true&sd=true
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/05 11:45:37  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  fga\[Bk][Bk][Bk][Bk][Bk]fa[ENTER]
+
+--- WINDOW  2026/12/05 11:45:41  [chrome.exe] facebook.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:45:42  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:45:45  [chrome.exe] LiT_Mastery_by_Wasabii.xlsx - Google Trang tính - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:45:46  [chrome.exe] Curate LiT Study List - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:45:46  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  if u got money, wait eth hit around 900
+  [LMB]
+  [LMB]
+  . btc around 35 is[Bk][Bk][Bk]k ish
+  [LMB]
+
+--- WINDOW  2026/12/05 11:46:30  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:31  [chrome.exe] tradingview.com/chart/pOUnDF1W/ - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:31  [chrome.exe] Live stock, index, futures, Forex and Bitcoin charts on TradingView - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:32  [chrome.exe] BTCUSDT - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:33  [chrome.exe] BTCUSDT 43,408.41 ▼ −4.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:33  [chrome.exe] BTCUSDT 43,408.40 ▼ −4.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:34  [chrome.exe] BTCUSDT 43,424.82 ▼ −4.56% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:34  [chrome.exe] BTCUSDT 43,424.80 ▼ −4.56% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:34  [chrome.exe] BTCUSDT 43,424.81 ▼ −4.56% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:46:35  [chrome.exe] BTCUSDT 43,428.42 ▼ −4.55% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:35  [chrome.exe] BTCUSDT 43,436.17 ▼ −4.54% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:35  [chrome.exe] BTCUSDT 43,437.69 ▼ −4.53% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:35  [chrome.exe] BTCUSDT 43,430.91 ▼ −4.55% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:36  [chrome.exe] BTCUSDT 43,430.90 ▼ −4.55% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:46:36  [chrome.exe] BTCUSDT 43,425.81 ▼ −4.56% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:37  [chrome.exe] BTCUSDT 43,424.71 ▼ −4.56% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:37  [chrome.exe] BTCUSDT 43,422.19 ▼ −4.57% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:37  [chrome.exe] BTCUSDT 43,422.18 ▼ −4.57% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:38  [chrome.exe] BTCUSDT 43,422.19 ▼ −4.57% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:38  [chrome.exe] BTCUSDT 43,422.18 ▼ −4.57% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:39  [chrome.exe] BTCUSDT 43,422.19 ▼ −4.57% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:39  [chrome.exe] BTCUSDT 43,425.81 ▼ −4.56% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:40  [chrome.exe] BTCUSDT 43,433.33 ▼ −4.54% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:40  [chrome.exe] BTCUSDT 43,433.34 ▼ −4.54% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:41  [chrome.exe] BTCUSDT 43,439.27 ▼ −4.53% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:41  [chrome.exe] BTCUSDT 43,449.45 ▼ −4.51% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:42  [chrome.exe] BTCUSDT 43,449.46 ▼ −4.51% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:46:44  [chrome.exe] BTCUSDT 43,454.31 ▼ −4.5% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:44  [chrome.exe] BTCUSDT 43,457.61 ▼ −4.49% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:45  [chrome.exe] BTCUSDT 43,459.93 ▼ −4.48% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:45  [chrome.exe] BTCUSDT 43,461.90 ▼ −4.48% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:46  [chrome.exe] BTCUSDT 43,466.20 ▼ −4.47% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:46  [chrome.exe] BTCUSDT 43,477.17 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:46  [chrome.exe] BTCUSDT 43,483.24 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:47  [chrome.exe] BTCUSDT 43,483.23 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:47  [chrome.exe] BTCUSDT 43,483.24 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:47  [chrome.exe] BTCUSDT 43,478.86 ▼ −4.44% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:48  [chrome.exe] BTCUSDT 43,477.53 ▼ −4.44% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:48  [chrome.exe] BTCUSDT 43,460.36 ▼ −4.48% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:48  [chrome.exe] BTCUSDT 43,457.61 ▼ −4.49% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:49  [chrome.exe] BTCUSDT 43,455.80 ▼ −4.49% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:49  [chrome.exe] BTCUSDT 43,454.33 ▼ −4.5% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:50  [chrome.exe] BTCUSDT 43,460.89 ▼ −4.48% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:51  [chrome.exe] BTCUSDT 43,456.93 ▼ −4.49% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:46:52  [chrome.exe] BTCUSDT 43,453.45 ▼ −4.5% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:52  [chrome.exe] BTCUSDT 43,453.00 ▼ −4.5% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:52  [chrome.exe] BTCUSDT 43,451.71 ▼ −4.5% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:53  [chrome.exe] BTCUSDT 43,453.01 ▼ −4.5% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:53  [chrome.exe] BTCUSDT 43,455.62 ▼ −4.49% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:46:53  [chrome.exe] BTCUSDT 43,459.50 ▼ −4.48% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:54  [chrome.exe] BTCUSDT 43,460.90 ▼ −4.48% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:54  [chrome.exe] BTCUSDT 43,467.48 ▼ −4.47% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:54  [chrome.exe] BTCUSDT 43,474.10 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:55  [chrome.exe] BTCUSDT 43,477.35 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:55  [chrome.exe] BTCUSDT 43,476.94 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:56  [chrome.exe] BTCUSDT 43,479.35 ▼ −4.44% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:56  [chrome.exe] BTCUSDT 43,482.85 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:56  [chrome.exe] BTCUSDT 43,486.47 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:57  [chrome.exe] BTCUSDT 43,486.48 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:57  [chrome.exe] BTCUSDT 43,486.47 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:58  [chrome.exe] BTCUSDT 43,493.96 ▼ −4.41% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:58  [chrome.exe] BTCUSDT 43,493.97 ▼ −4.41% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:58  [chrome.exe] BTCUSDT 43,494.82 ▼ −4.41% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:59  [chrome.exe] BTCUSDT 43,488.72 ▼ −4.42% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:59  [chrome.exe] BTCUSDT 43,491.32 ▼ −4.41% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:59  [chrome.exe] BTCUSDT 43,493.06 ▼ −4.41% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:46:59  [chrome.exe] BTCUSDT 43,479.34 ▼ −4.44% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:47:00  [chrome.exe] BTCUSDT 43,477.68 ▼ −4.44% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:47:00  [chrome.exe] BTCUSDT 43,477.35 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:47:00  [chrome.exe] BTCUSDT 43,474.74 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:47:01  [chrome.exe] BTCUSDT 43,474.73 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:47:01  [chrome.exe] BTCUSDT 43,471.96 ▼ −4.46% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:47:01  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:47:01  [chrome.exe] BTCUSDT 43,477.06 ▼ −4.45% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/05 11:47:02  [chrome.exe] BTCUSDT 43,483.21 ▼ −4.43% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/05 11:47:02  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
