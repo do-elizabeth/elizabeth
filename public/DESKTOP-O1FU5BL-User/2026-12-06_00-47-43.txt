@@ -1,0 +1,1546 @@
+﻿  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:24  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:24  [chrome.exe] Hộp thư đến (3.300) - pugkid2003@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:25  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:26  [chrome.exe] Week 13: Blood Quantum and Final Exam Review - ENGL-1123-026 - Intro to Academic Writing - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:31  [chrome.exe] Rolex Datejust 36 NEW 2026 Chocolate Diamond Dial Two Tone... for $29,995 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]c
+  [Clipboard]
+  https://www.chrono24.com/rolex/rolex-datejust-36-new-2026-chocolate-diamond-dial-two-tone-rose-gold-fluted-bezel-jubilee--id47612888.htm?searchHash=b55757b3_Uqs8LR&pos=97
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:35  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]v[ENTER]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:42  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:47  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:07:53  [Discord.exe] Friends - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:01  [Discord.exe] @16•DFY - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:03  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:08:04  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:08:04  [Discord.exe] @16•DFY - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:05  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:08:07  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:08  [chrome.exe] Parcel information - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:11  [chrome.exe] | 17TRACK - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:12  [chrome.exe] Rolex Datejust 36 NEW 2026 Chocolate Diamond Dial Two Tone... for $29,995 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:08:15  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:08:18  [chrome.exe] Rolex Datejust 36 NEW 2026 Chocolate Diamond Dial Two Tone... for $29,995 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  roty[Bk][Bk]tal[Bk][Bk][Bk]yal [Bk][Bk][Bk][Bk]lex day date[ENTER]
+
+--- WINDOW  2026/12/06 00:08:31  [chrome.exe] chrono24.com/rolex/day-date--mod47.htm?dosearch=true&query=rolex+day+date - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:08:32  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:37  [chrome.exe] Rolex Day Date President 228235 40mm Chocolate Roman Dial 18k... for $48,995 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:45  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:08:58  [chrome.exe] Rolex UNWORN Day-Date 40mm Slate Ombre Dial 228235 Rose Gold... for $68,425 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:09:07  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:09:25  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:09:37  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:10:07  [chrome.exe] Rolex Day-Date UNWORN 2026 BLACK OMBRE DIAL ROSE GOLD for $65,945 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:10:33  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:11:14  [chrome.exe] Rolex President Day-Date Rose Gold Brown Diamond Dial Mens... for $43,850 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:11:33  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:13:05  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:13:06  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  '-----[Bk][Bk][Bk][Bk][Bk][Bk][Bk];-[Bk]00000000[ENTER]
+  chuyen nghiep luon[ENTER]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:13:27  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:14:00  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  '--[Bk][Bk][Bk][Bk];00000[ENTER]
+  mot doi thanh jiss[Bk][Bk]issu case study[ENTER]
+
+--- WINDOW  2026/12/06 00:14:27  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:14:27  [chrome.exe] Rolex President Day-Date Rose Gold Brown Diamond Dial Mens... for $43,850 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:14:35  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:14:35  [chrome.exe] google.com/search?q=Rolex+Day-Date+President+Day-Date+Rose+Gold+Brown+Diamond+Dial+Mens+Watch+128235+Box+2021&rlz=1C1VDKB_enCA1181CA1181&sourceid=chrome&ie=UTF-8&source=chrome.ctxt - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:14:36  [chrome.exe] Rolex Day-Date President Day-Date Rose Gold Brown Diamond Dial Mens Watch 128235 Box 2021 - Google Search - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:14:38  [Discord.exe] @🐦‍🔥JiiSSu🐦‍🔥 - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:14:39  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:14:50  [chrome.exe] Rolex Day-Date President Day-Date Rose Gold Brown Diamond Dial Mens Watch 128235 Box 2021 - Google Search - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:14:51  [chrome.exe] Rolex President Day-Date Rose Gold Brown Diamond Dial Mens... for $43,850 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:14:54  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:15:06  [chrome.exe] Rolex Day-Date 40 for $55,555 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:15:10  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:15:31  [chrome.exe] Rolex Day Date President 228238 40mm Black Motif Dial 18k... for $46,995 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:15:50  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:16:00  [chrome.exe] Rolex Day-Date 40 Full Set, White Gold, Meteorite Baguette Dial for $63,999 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:16:30  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:16:46  [chrome.exe] Rolex 2026 NEW Day-Date 40 Green Ombre 228238 Yellow Gold... for $67,800 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:16:49  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:17:04  [chrome.exe] Rolex Day-Date 40 40mm Rose Gold Brown baguette Dial president... for $53,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:17:06  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:17:38  [chrome.exe] Rolex Day-Date Rolex Oyster Perpetual Day-Day Mother of Pearl... for $64,900 for sale from a Private Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:17:53  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:17:54  [chrome.exe] Hộp thư đến (3.301) - pugkid2003@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:17:56  [chrome.exe] Yêu cầu quyền truy cập vào "LiT_Mastery_Folder" - pugkid2003@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:18:04  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:18:08  [chrome.exe] Rolex Day-Date 40 Presidential Blue Roman + PAVE Diamonds... for $53,500 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:18:24  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:18:36  [chrome.exe] Rolex Day-Date Like New 2019 Sundust Roman Presidential 228235... for $48,000 for sale from a Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:18:41  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:18:46  [chrome.exe] Rolex - Pre-owned Rose Gold Day-Date 40 Presidential Chocolate... for $65,500 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:18:53  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:19:13  [chrome.exe] Rolex 128235 Day-Date 36 mm 18K Rose Gold White Dial President... for $48,500 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:19:15  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:19:32  [chrome.exe] Rolex Day-Date Ice Blue Diamond Dial Platinum 228396TBR for $125,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:19:52  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:21:44  [chrome.exe] Rolex President Men's 128236 Platinum Watch for $65,750 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:21:47  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:22:35  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:22:49  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:22:55  [chrome.exe] Rolex Day-Date 40 UNWORN 2026 ROMAN DIAL PLATINUM FULL SET for $84,945 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:22:59  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:24:18  [chrome.exe] Rolex UNWORN Day-Date 40mm Slate Ombre Dial 228235 Rose Gold... for $68,425 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:24:32  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:25:13  [chrome.exe] chrono24.com/rolex/day-date--mod47-10.htm?query=rolex+day+date - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:25:14  [chrome.exe] Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:25:14  [chrome.exe] Just a moment... - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:25:17  [chrome.exe] Yêu cầu quyền truy cập vào "LiT_Mastery_Folder" - pugkid2003@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:25:18  [chrome.exe] Hộp thư đến (3.300) - pugkid2003@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:25:19  [chrome.exe] Inbox - maithenamcuong@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:25:19  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:25:20  [chrome.exe] Just a moment... - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:25:21  [chrome.exe] chrono24.com/rolex/day-date--mod47-10.htm?query=rolex+day+date - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:25:21  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:25:57  [chrome.exe] Rolex Day-Date Like New 2024 Ombré Slate Dial President Full... for $66,000 for sale from a Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:26:04  [chrome.exe] www.chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:26:06  [chrome.exe] chrono24.com/rolex/day-date--mod47-10.htm?query=rolex+day+date&__cf_chl_tk=CnAJ9cjSSi-7xkkgMK0mmdb7XJ9zgPNNLUuiLZraNWARBP7Pavferz2SZGL9ryUsDVyLriH7_2Uay0H0os7QouAj9xO5SWG3S334xQcRc0wowU_x1pw50spS8t1Fu9eS1yQg8qujULs7ivVnd1I9gNqwF41fz98 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:26:07  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:26:34  [chrome.exe] Rolex Day-Date Chocolate Dial 40mm for $53,265 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:26:38  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:26:44  [chrome.exe] Rolex Day-Date Excellent condition Brown Ombre Diamond Dial for $44,295 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:26:54  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:28:11  [chrome.exe] Rolex Day-Date Ice Blue Index President Unworn for $84,985 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:28:18  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:29:00  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:29:31  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:29:32  [chrome.exe] Rolex Day-Date 2026 Unworn Eisenkiesel Diamond Baguette... for $75,250 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:29:41  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:30:43  [chrome.exe] Rolex Day-Date Brand new fully stickered wood card 2026 for $66,000 for sale from a Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:30:57  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:31:55  [chrome.exe] Rolex Day-Date 36 Mother of Pearl Diamond Set White Gold... for $42,995 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:32:04  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:32:26  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:32:50  [chrome.exe] Hộp thư đến (3.300) - pugkid2003@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:32:51  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:32:54  [chrome.exe] Hộp thư đến (3.300) - pugkid2003@gmail.com - Gmail - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:32:55  [chrome.exe] youtube.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:32:55  [chrome.exe] YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  rolex day date chco
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:03  [chrome.exe] rolex day date chocolate dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:07  [chrome.exe] YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:33:08  [chrome.exe] The ULTIMATE Rolex Day Date 40 - Chocolate Baguette Dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:09  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:28  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:28  [chrome.exe] Currently Waitlisted Courses - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:29  [chrome.exe] Best Watch Resale Value - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:31  [chrome.exe] The ULTIMATE Rolex Day Date 40 - Chocolate Baguette Dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:33:59  [chrome.exe] rolex day date chocolate dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:34:02  [chrome.exe] BRAND NEW ROLEX 228235 DAY-DATE ROMAN CHOCOLATE DIAL EVEROSE GOLD OYSTER 40MM - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:34:08  [chrome.exe] rolex day date chocolate dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:34:11  [chrome.exe] Rolex Day-Date 40mm Rose Gold Chocolate Diamond Baguette - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:34:14  [chrome.exe] rolex day date chocolate dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:34:15  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]
+  [Clipboard]
+  https://www.chrono24.com/rolex/rolex-day-date--id49829093.htm
+  c
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:34:32  [chrome.exe] rolex day date chocolate dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:34:52  [chrome.exe] The ULTIMATE Rolex Day Date 40 - Chocolate Baguette Dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:34:54  [chrome.exe] ROLEX Daydate With BAGUETTE DIAMOND Chocolate Dial 228235 Review - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:35:03  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Ctrl]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v[ENTER]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:35:09  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:35:13  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:35:13  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:35:16  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:36:38  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:36:42  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:36:46  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:36:57  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:36:58  [chrome.exe] Rolex Day-Date New 228235 Eisenkiesel baguette Dial Presidenti... for $70,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:37:02  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:37:24  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:37:31  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:37:34  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:37:42  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:37:52  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:37:52  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:02  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:38:02  [chrome.exe] chrono24.com/rolex/rolex-day-date--id49829093.htm - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:38:02  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:29  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:38:29  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:38:33  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:38:33  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:40  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:41  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:42  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:49  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:50  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:38:57  [chrome.exe] ROLEX Daydate With BAGUETTE DIAMOND Chocolate Dial 228235 Review - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:39:29  [chrome.exe] rolex day date chocolate dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:39:46  [chrome.exe] Unboxing: Rolex Day Date Chocolate w/ Baguette Dial 🍫💎 DM for availability 📲 #228235 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:40:00  [chrome.exe] rolex day date chocolate dial - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:40:16  [chrome.exe] Rolex Day-Date | IN STOCK | 2024 Full Set for $52,000 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:40:17  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:40:18  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:40:20  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:40:20  [chrome.exe] chrono24.com/rolex/rolex-datejust-36-new-2026-chocolate-diamond-dial-two-tone-rose-gold-fluted-bezel-jubilee--id47612888.htm?searchHash=b55757b3_Uqs8LR&pos=97 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:40:21  [chrome.exe] Rolex Datejust 36 NEW 2026 Chocolate Diamond Dial Two Tone... for $29,995 for sale from a Trusted Seller on Chrono24 - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:40:42  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:40:48  [chrome.exe] Rolex Day-Date | Chrono24.com - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/06 00:41:16  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Bk]=
+  [LMB]
+  [Bk]
+  [LMB]
+  [Bk]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl]
+  [LMB]
+  [Ctrl]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Bk]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Bk]
+  [LMB]
+  [Bk]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Bk]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:41:53  [chrome.exe] NQ1! - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:41:53  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [RMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:42:05  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:42:05  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:44:04  [chrome.exe] NQ1! 26,937.75 ▼ −2.6% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:45:47  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:46:38  [chrome.exe] facebook.com/groups/ngocphithuy/permalink/1197223322786767 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:46:38  [chrome.exe] Phỉ Thúy Hội Quán | Tui hiu ling với cắt xỏ chuỗi hàng ngày cùng với bộ xương khớp tuổi 80🤣🤣 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/06 00:46:39  [chrome.exe] Phỉ Thúy Hội Quán | Tui hiu ling với cắt xỏ chuỗi hàng ngày cùng với bộ xương khớp tuổi 80🤣🤣 | Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/06 00:46:42  [chrome.exe] Facebook - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
