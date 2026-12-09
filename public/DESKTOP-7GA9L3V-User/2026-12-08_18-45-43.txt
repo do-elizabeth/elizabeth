@@ -1,0 +1,127 @@
+﻿
+--- WINDOW  2026/12/08 17:55:47  [powershell.exe] C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 17:56:13  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]
+  [Clipboard]
+  https://t.me/+eAezGGPZvfRhNGVk
+  ccccccc
+  [LMB]
+
+--- WINDOW  2026/12/08 17:57:05  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl]v
+  [LMB]
+  [Bk][Bk][Bk]100
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 17:57:42  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v[ENTER]
+  [LMB]
+  ba
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v
+
+--- WINDOW  2026/12/08 17:58:57  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 17:59:04  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 17:59:05  [chrome.exe] Home - Kudo Funded - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 17:59:07  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]
+  [Clipboard]
+  https://t.me/TJTRADESGOLD
+  [LMB]
+
+--- WINDOW  2026/12/08 18:01:26  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v
+  [LMB]
+  [LMB]
+  [Clipboard]
+  @smithcheese
+  @havefeelingsformoney
+  @rhyshanley
+  @jackrrooney
+  @Adrian_Nalepka_ID_544752
+  @Bradi385
+  @m040z
+  @kiranfx17
+  @jsbristol
+  @OGComingThru
+
+--- WINDOW  2026/12/08 18:05:55  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v[ENTER]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 18:06:30  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 18:06:30  [brave.exe] Gigs - Brave
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 18:06:32  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 18:06:38  [chrome.exe] Surnell S. - Prop Firm Trader | Pass FTMO Challenge | Forex Account Manager | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 18:06:42  [chrome.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 18:07:20  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 18:10:47  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 18:10:47  [ShellExperienceHost.exe] Windows Shell Experience Host
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 18:10:48  [ShellExperienceHost.exe] Action center
+----------------------------------------------------------------------------
+  [LMB]
