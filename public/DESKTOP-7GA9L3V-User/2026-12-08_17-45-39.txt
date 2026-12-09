@@ -1,0 +1,598 @@
+﻿  [LMB]
+
+--- WINDOW  2026/12/08 16:45:40  [chrome.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 16:45:52  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 16:46:02  [chrome.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 16:46:14  [chrome.exe] Freelancer Profile - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 16:46:22  [chrome.exe] Adebisi S. - MT5 EA Developer | Forex Account Management Automation | Prop Trader | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 16:46:53  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:46:54  [chrome.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 16:46:58  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 16:47:10  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:47:30  [chrome.exe] Surnell S. - Prop Firm Trader | Pass FTMO Challenge | Forex Account Manager | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:48:15  [chrome.exe] Upwork Login - Log in to your Upwork account - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:48:31  [dwm.exe] Upwork Login - Log in to your Upwork account - Google Chrome (Not Responding)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:48:36  [chrome.exe] Upwork Login - Log in to your Upwork account - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 16:48:40  [dwm.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:48:41  [chrome.exe] Upwork Login - Log in to your Upwork account - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 16:48:51  [dwm.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:48:51  [dwm.exe] Adebisi S. - MT5 EA Developer | Forex Account Management Automation | Prop Trader | Upwork - Google Chrome (Not Responding)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:49:19  [chrome.exe] Adebisi S. - MT5 EA Developer | Forex Account Management Automation | Prop Trader | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:50:41  [CloudNotifications.exe] Low disk space
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 16:51:00  [chrome.exe] Adebisi S. - MT5 EA Developer | Forex Account Management Automation | Prop Trader | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:52:13  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:52:14  [chrome.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 16:52:20  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:52:20  [chrome.exe] Project Catalog | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 16:52:55  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:52:56  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:52:56  [chrome.exe] Upwork Login - Log in to your Upwork account - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 16:53:25  [chrome.exe] Freelancer Profile - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:53:30  [chrome.exe] Surnell S. - Prop Firm Trader | Pass FTMO Challenge | Forex Account Manager | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:55:51  [powershell.exe] C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:56:22  [chrome.exe] Surnell S. - Prop Firm Trader | Pass FTMO Challenge | Forex Account Manager | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 16:57:01  [powershell.exe] C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 17:10:28  [chrome.exe] Surnell S. - Prop Firm Trader | Pass FTMO Challenge | Forex Account Manager | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 17:25:47  [powershell.exe] C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 17:26:14  [chrome.exe] Surnell S. - Prop Firm Trader | Pass FTMO Challenge | Forex Account Manager | Upwork - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 17:28:55  [chrome.exe] Free up space to continue
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/08 17:39:16  [chrome.exe] Surnell S. - Prop Firm Trader | Pass FTMO Challenge | Forex Account Manager | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 17:39:23  [chrome.exe] Adebisi S. - MT5 EA Developer | Forex Account Management Automation | Prop Trader | Upwork - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/08 17:39:26  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl]c
+  [Clipboard]
+  https://t.me/Nurtech_labs
+  [LMB]
+
+--- WINDOW  2026/12/08 17:40:03  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v
+  [LMB]
+  [LMB]
+  [Clipboard]
+  @SimpleEA_Official
+  @Lawaamid9396
+  @jasonhyolo
+  @Almusty2
+  @falex02
+  @sabrinajen22
+  @Danilofx1
+  @Bill208
+  @Gina22269
+  @LinTao_65
+  @tafa_kum
+  @OfficialSimpleea
+  @DavidEABOT1
+  @Liamlucy1
+  @Alex_Mor5
+  @Brilliantcapital086
+  @waris_twam
+  @Lateefat013
+  @Adriandanya
+  @Zionq10
+  @CapitalElMansouri
+  @LY_TRADE
+  @yeatnuts
+  @Daveeegge
+  @Tiphe_22
+  @AI_CryptoPharaoh
+  @Ak8kt
+  @JonathanSantaolalla
+  @Jasonmiller113
+  @Rawker17
+  @Excellentfx3
+  @asaptrell
+  @Alphafxea1
+  @Sevtaye
+  @AlphaPhoenixSupport
+  @Alex_965
+  @Kai8575
+  @Can8161
+  @Achievement_Hackers
+  @driverdyzio26
+  @lucas_1233
+  @Sakeny42
+  @Keal08
+  @Abdulqum
+  @Tracysmith0t
+  @phammartin
+  @Martinage_28
+  @adeotiibr
+  @royal6578
+  @Aremu146
+  @jmaney
+  @J0hnTRADES
+  @UMly7974
+  @tempmarc
+  @Oluwadantaa
+  @Ambass4944e2
+  @Quadri7747
+  @BAAAS90
+  @Calverly
+  @Yuzazifxe
+  @didikurnia
+  @fundmakelifegood
+  @victoradl
+  @Natita_fr
+  @Hahaha2121
+  @lerioof
+  @jenevany
+  @CSFSAL
+  @PetrVojtacapital
+  @Veme_8099
+  @beautydaisy24
+  @Emman_1262
+  @Paulo_435
+  @badassmaxx
+  @muzdani525
+  @BatmanCallMe
+  @prestigeforex_tradingbot_support
+  @MistahJ007
+  @Taise84
+  @Mateo6774
+  @Tshepho79
+  @Cudownyorge
+  @Ak_cgcs
+  @Dmitrii5443
+  @King042019
+  @bitsafesupport2
+  @NouraKOLs
+  @mstuggi
+  @Spyker97
+  @Kitabeuty
+  @moosimoots
+  @Ahmedfarhatad1
+  @Sardanapalos79
+  @Neirjsemmit
+  @rainchris
+  @ghliiopi
+  @mmm4me
+  @Catbugas
+  @pilunetwork
+  @elsubaiey
+  @Pastrrani
+  @Anifbaba
+  @MadysonFranecki58191
+  @ballarobi007
+  @wernimo63
+  @sabodiga1
+  @iyanajadeh77
+  @NeedAGothMommy
+  @call_center71
+  @Shifaaax
+  @iram1794
+  @Meetya88
+  @Vikibacsi
+  @bellian_J
+  @No_Drama5
+  @GeorgeElGreco
+  @Abduljos227
+  @meryemtunc1
+  @mr_vanya01
+  @IB1940
+  @lucasmicheal222
+  @AurexTradingOfficial
+  @ZoR00777
+  @Joh_789
+  @oshioyi
+  @Juandv0
+  @Ridohxf
+  @Majekfx
+  @grn_111
+  @Immanueli112
+  @Johnnny_G
+  @talayehn1
+  @EmmanTai
+  @GaoLei54
+  @Luis3mart
+  @Hero4Hero1
+  @Williamsdonfx_01
+  @Fareedher
+  @Ziglu5
+  @ashwaq786055
+  @Patrick870000
+  @BiancaKnauwi
+  @Carlos51010
+  @Christoa
+  @Chamakam
+  @DomantasHey
+  @Tun_fxea
+  @ShawonGT
+  @uncleheard
+  @solprinz
+  @DARUP11
+  @WonderfulPrince
+  @bman04
+  @Eurostarea
+  @FIKAHH
+  @Olakunle7800
+  @La_Fleur_FX
+  @SecuredWealth09
+  @Bumeris777
+  @jamalolaide
+  @jxk26
+  @Voodooworks
+  @dRewville
+  @el7awy_karamo
+  @AlbertoB33
+  @rkrkklu
+  @Goldentime1177
+  @Benjaminxf
+  @VelionEAadmin
+  @Laligadert
+  @the_ea_trading_guy
+  @Muhammatrader
+  @Valentina0j0
+  @Emmdab
+  @cafioficial1
+  @Dvoris88
+  @Aliquoted
+  @lowlife_88
+  @one2Depart
+  @Hffcgvjji
+  @deepakagrawal20
+  @Anavidos
+  @iamsmek
+  @RicGer
+  @XauProfessor0
+  @Alexsmart2
+  @Prashant050199
+  @Iroszs1
+  @nurtech87
+  @Sergio2457
+  @bkb234
+  @joycefx29
+  @walid1101
+  @albertosca88
+  @diegorevautama
+  @Carta70
+  @colly123456
+  @Tangwaipeng
+  @iamcryptobillionaire
+  @Javiev7
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 17:42:18  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v[ENTER]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]
+  [Clipboard]
+  https://t.me/ssfxfreegroup
+  ccccccc
+  [LMB]
+
+--- WINDOW  2026/12/08 17:43:01  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl][Ctrl]v
+  [LMB]
+  [LMB]
+  [Clipboard]
+  @Min_yoongi_official
+  @Visssssssbbb
+  @arushkasaligram
+  @ngaliani
+  @Abhis0921
+  @BigRomeo1
+  @rey_selasie
+  @ANYADOLLAR
+  @NFTCPII
+  @mahmoud112000hm
+  @youngdon_1
+  @mubz123456789
+  @only_alenaaflora
+  @GeraldoBenadie
+  @kvedant07
+  @fahim_soni
+  @blaifx
+  @koros04
+  @Qaamau
+  @JoelJPFX
+  @CraigPips
+  @Azizhossain1
+  @aditya_fx_trader
+  @Fairpricetrader
+  @Chalemfusi9
+  @FaiyajYar
+  @Timijubril
+  @New0e0
+  @Babaji14
+  @Prem_thakkar
+  @tamimy10
+  @Aado20
+  @ujjwal219x
+  @kim_myers510
+  @Jarmantas
+  @OmMaKi
+  @AK_2523
+  @Ummuahmed123
+  @KanasePritam
+  @Bantykanoje
+  @theeaxin
+  @james3283
+  @Sriii13
+  @justme47hj
+  @Mr_Prasad_369
+  @MNSI48mnisi
+  @gautamsnk
+  @jonnofarr
+  @saliyahiren
+  @Gurwindr
+  @K_u_m_a_r_9665
+  @dabhoiwala
+  @daxmediang
+  @ophelia12028
+  @DP0178
+  @mudafx10
+  @Smartkido
+  @varun150494
+  @Akram786920
+  @hawt_debby
+  @KitsoSups
+  @khemanirajeev
+  @Ronzvvv
+  @Nav_bhullar_7432
+  @Skhumel
+  @marrywunna
+  @Mark242424241
+  @ssandhu054
+  @Imani_Ayew
+  @Nadeem_lkw
+  @kamboj816
+  @Albert_alexander04
+  @amitmakwana666
+  @biswa_traderr
+  @Luxkingsman
+  @FxPA49
+  @sanketbute
+  @TraderPlusSupport
+  @kodwrld
+  @Ibbiza7
+  @Alan_okc0
+  @Education_stock_Forex_Market
+  @churches100k
+  @Masterpips12
+  @suzpekt1
+  @VILEXXLUTHORRRR234
+  @henzz888
+  @SayFD998
+  @aryan0k
+  @adii0804
+  @Rjtstyle
+  @prathamk9779
+  @iceman_997
+  @virat54
+  @GTK_Anon
+  @ErBhattii
+  @GK_Barizta
+  @jagmeet_singh6
+  @Amit_Aulakh005
+  @Vamshiraj1
+  @P_Mantele
+  @Hemantrao7o
+  @mukuka293
+  @gauravk1007
+  @oolonglover
+  @anknath
+  @TiQSCFG9OtUejlh
+  @heetpatel919
+  @Sonu_verma7
+  @Zanerb
+  @ASR3196
+  @Ammie_96
+  @Thakur_Ka_Chora
+  @Shambhuraj711
+  @mr_dot_a
+  @Shajshaz
+  @Dipak018
+  @omwarkad_111
+  @MRT_WARDHA
+  @tradesupportxau
+  @calliptomoffat
+  @The_Chill_Guy_FX
+  @blurrypearl
+  @Ahmed_alqawas
+  @Ibghassan
+  @ttrrrr16
+  @ApuravGaur
+  @Ayola_11
+  @CLINTON_PH
+  @forex_abhi_trader
+  @Junaid_weaver
+  @Kendrickkim19
+  @Doha_Alfadil
+  @iamabrar07
+  @jabermahmood95
+  @Kunalrajput111
+  @Harrieslogs
+  @sanjogmahajan_29
+  @lekan_fx
+  @ABRAA124
+  @steady76
+  @ds_7711
+  @Quietdog1
+  @sumandaas1
+  @Himanshu_111111198
+  @Nisargg_07
+  @Harshalp01
+  @sultan7860
+  @AGT15yy7
+  @Issi_D
+  @YC0095
+  @ranran0720
+  @Joe51219
+  @smartinvestingtoday
+  @mileeessjr
+  @adeolu_taderi
+  @yung_frosh_02
+  @NICHOLASTRIAD
+  @mosalahwolf
+  @Bigmanh1
+  @haxyloto
+  @Anmolsingh_14
+  @we2f2
+  @AAAAAA11008
+  @akashd78617
+  @DAGREATWAX
+  @BURAKYKSK
+  @ROMY631
+  @Manwidzo
+  @ashi_saraswat
+  @noixy_alien
+  @Abdulmannan9239
+  @Tradingchanneladminfx
+  @Stonedzooie
+  @Kvibhash47
+  @floydwillock
+  @adrianxo10
+  @wealth_033
+  @Dinesh26786
+  @GNFails
+  @Loll0422
+  @Dilhaihindustani223
+  @Lobi_green
+  @Chinaboy21
+  @USAMA_ICT
+  @Validationservice
+  @real_victor21
+  @Omarchachu
+  @stive_hany
+  @khaledakthar
+  @kellyusd
+  @Godhani_t
+  @MACOFOREX
+  @thenextmillionaire19
+  @BISI_29
+  @AwaisA10
+  @meshackojiere
+  @VikramS14
+  @saefs
+  @Maxx00011111111
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/08 17:44:13  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  l
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl][Ctrl][Ctrl]v[ENTER]
+  [LMB]
+  [LMB]
+  [LMB]
