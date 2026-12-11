@@ -1,0 +1,186 @@
+﻿
+--- WINDOW  2026/12/10 22:35:01  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:35:19  [ShellExperienceHost.exe] Network Connections
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  h
+
+--- WINDOW  2026/12/10 22:35:36  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:35:37  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:36:45  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/10 22:37:49  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [Clipboard]
+  https://t.me/Crypto28_hu
+  [LMB]
+
+--- WINDOW  2026/12/10 22:38:23  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]
+  [Clipboard]
+  https://t.me/ForexFusion25
+
+--- WINDOW  2026/12/10 22:38:32  [chrome.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Ctrl][Ctrl]v
+  [LMB]
+  200
+  [LMB]
+  [LMB]
+  [Clipboard]
+  @mambajr34
+  @weenat6
+  @mrs_cappa
+  @SPtradeZ
+  @CG6707
+  @biscuitdolly123
+  @joealex17_89
+  @jamiemck1
+  @deej6788
+  @Hdouglass
+  @NickyHart05
+  @SeanaMac
+  @scottrobertson6
+  @BaileyJFX
+  @Brettmccay18
+  @smokeyv2710
+  @leewood1312
+  @STOCKEDIT99
+  @repsourcegla
+  @camha20
+  @JoeMcdonald97
+  @amirfarshchin
+  @BACKPAKBOYZZ
+  @andymcg90
+  @caramcleish02
+  @rmcc27
+  @richyyy03
+  @tucsz1
+  @park_066
+  @OswaldAlp
+  @Jordan_H2024
+  @lg4856
+  @divh178
+  @k109832
+  @rfx_life
+  @tommyjco
+  @a_crk02
+  @M_P1925
+  @dank_boyz_smallz
+  @blair_q
+  @G12345551
+  @macdon69
+  @xbtvu7
+  @rmcraed
+  @d1vid27
+  @Nleslie0
+  @mds23059
+  @c8251
+  @smAcab
+  @gregfine09
+  @DMTRADEZ
+  @l150501
+  @u76_hooligans
+  @ptrcdank
+  @r40oht
+  @Joshuamcnally
+  @JF678
+  @TNTbenOfficial
+  @J4M_1233
+  @heinrichhimmler25
+  @jamie_mun1
+  @slowgoverment828
+  @elitexau01
+  @Peejmartin
+  @Liamkinnaird
+  @Asaadfitness
+  @jackbaileyy
+  @Mich_07_1
+  @alistairmcintosh45
+  @Archieward99
+  @J_McL4ren
+  @khunter07
+  @Jmac558
+  @westsideDispensary1
+  @D09M3
+  @J47899
+  @Grog303
+  @FKY1312
+  @JM2103
+  @cal519
+  @r_22677
+  @TheGreenHouse294
+  @Ki8ransmith
+  @ARGFX_1
+  @rhn786s
+  @spgall7
+  @mcllll_23
+  @caseyjones2005
+  @arhumh07
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/10 22:40:33  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [Ctrl]v
+
+--- WINDOW  2026/12/10 22:40:38  [chrome.exe] Free up space to continue
+----------------------------------------------------------------------------
+  [ENTER]
+
+--- WINDOW  2026/12/10 22:40:39  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:40:39  [chrome.exe] Settings - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:40:40  [chrome.exe] Settings - All sites - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:40:47  [chrome.exe] Telegram Web - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [ENTER]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/10 22:41:10  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:41:12  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:41:12  [SearchHost.exe] Search
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/10 22:41:13  [StartMenuExperienceHost.exe] Start
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+================================================================================
+ SESSION START  2026/12/11 03:27:05
+================================================================================
+
+
+--- WINDOW  2026/12/11 03:27:06  (no active window)
+----------------------------------------------------------------------------
