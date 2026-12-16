@@ -1,0 +1,1832 @@
+﻿  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]z
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 01:19:09  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 01:19:09  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 01:19:10  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [Ctrl]zzzz
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]z
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 01:44:00  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 01:44:00  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 01:44:31  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [Ctrl]z
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 01:50:29  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 01:50:32  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  z
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 01:58:33  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 01:58:43  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 01:59:33  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 01:59:34  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 02:00:26  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:00:26  [Discord.exe] #🗓️daily-bias | SuSu ISLAND - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/12 02:00:30  [Discord.exe] #recap-chatchung | SuSu ISLAND - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:00:36  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 02:01:54  [Discord.exe] #recap-chatchung | SuSu ISLAND - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/12 02:02:00  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:06  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:06  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:06  [obs64.exe] OBS 32.0.4 - Profile: Untitled - Scenes: Untitled
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/12 02:02:11  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:12  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:12  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:13  [chrome.exe] discord.com/channels/1489328152588058824/1571056596941803570 - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:13  [chrome.exe] Discord - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/12 02:02:18  [chrome.exe] • Discord - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:18  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:19  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:19  [Discord.exe] #kien-source | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/12 02:02:21  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:22  [chrome.exe] drive.google.com/drive/u/1/folders/1WKQ0kM74SCJIxkz8ojpbO9ZG781KYnKj?usp=sharing - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:23  [chrome.exe] Kien Source - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 02:02:27  [chrome.exe] Open
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 02:02:34  [chrome.exe] Kien Source - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:37  [Discord.exe] #kien-source | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:02:37  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [RMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 02:03:42  [chrome.exe] Kien Source - Google Drive - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:03:42  [chrome.exe] NQ1! 26,322.50 ▲ +1.18% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/12 02:03:51  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:03:52  [obs64.exe] OBS 32.0.4 - Profile: Untitled - Scenes: Untitled
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:03:53  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/12 02:03:56  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:03:56  [SearchHost.exe] Search
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/12 02:03:57  [StartMenuExperienceHost.exe] Start
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/12 02:03:58  (no active window)
+----------------------------------------------------------------------------
+
+================================================================================
+ SESSION START  2026/12/16 10:27:24
+================================================================================
+
+
+--- WINDOW  2026/12/16 10:27:24  [ShellHost.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:24  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:27  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:31  [chrome.exe] d2l.langara.bc.ca/d2l/home - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:32  [chrome.exe] New Tab - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:36  [chrome.exe] tradingview.com/chart/pOUnDF1W/ - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:36  [chrome.exe] Homepage - Langara College - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:38  [chrome.exe] NQ1! - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:38  [chrome.exe] NQ1! 26,281.50 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:39  [chrome.exe] NQ1! 26,278.75 ▲ +1.01% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:40  [chrome.exe] NQ1! 26,278.25 ▲ +1.01% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:40  [chrome.exe] NQ1! 26,281.00 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:41  [chrome.exe] NQ1! 26,280.50 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:42  [chrome.exe] NQ1! 26,280.75 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:42  [chrome.exe] NQ1! 26,281.75 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:43  [chrome.exe] NQ1! 26,282.75 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:44  [chrome.exe] NQ1! 26,284.25 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:45  [chrome.exe] NQ1! 26,283.25 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:46  [chrome.exe] NQ1! 26,282.00 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:47  [chrome.exe] NQ1! 26,281.75 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:47  [chrome.exe] NQ1! 26,287.25 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:48  [chrome.exe] NQ1! 26,286.00 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:49  [chrome.exe] NQ1! 26,286.25 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:50  [chrome.exe] NQ1! 26,287.00 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:50  [ShellExperienceHost.exe] New notification
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:50  [chrome.exe] NQ1! 26,287.25 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:51  [chrome.exe] NQ1! 26,285.75 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:52  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:54  [explorer.exe] Program Manager
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:55  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:55  [chrome.exe] NQ1! 26,287.50 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:55  [chrome.exe] NQ1! 26,288.50 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:55  [chrome.exe] NQ1! 26,288.75 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:56  [chrome.exe] NQ1! 26,289.00 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:57  [chrome.exe] NQ1! 26,289.75 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:58  [chrome.exe] Untitled - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:58  [chrome.exe] youtube.com - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:27:58  [chrome.exe] YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:59  [chrome.exe] NQ1! 26,291.25 ▲ +1.06% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:27:59  [chrome.exe] NQ1! 26,290.75 ▲ +1.06% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:00  [chrome.exe] NQ1! 26,288.50 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:01  [chrome.exe] NQ1! 26,290.50 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:02  [chrome.exe] NQ1! 26,291.00 ▲ +1.06% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:03  [chrome.exe] NQ1! 26,288.00 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:03  [chrome.exe] NQ1! 26,289.00 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:04  [chrome.exe] NQ1! 26,290.00 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:05  [chrome.exe] NQ1! 26,292.25 ▲ +1.06% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:06  [chrome.exe] NQ1! 26,290.00 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:07  [chrome.exe] NQ1! 26,289.50 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:07  [chrome.exe] NQ1! 26,291.75 ▲ +1.06% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:08  [chrome.exe] NQ1! 26,291.50 ▲ +1.06% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:09  [chrome.exe] NQ1! 26,290.25 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:10  [chrome.exe] NQ1! 26,289.75 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+
+--- WINDOW  2026/12/16 10:28:11  [chrome.exe] NQ1! 26,289.50 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:12  [chrome.exe] NQ1! 26,288.25 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:13  [chrome.exe] NQ1! 26,289.00 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:14  [chrome.exe] NQ1! 26,289.50 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:15  [chrome.exe] NQ1! 26,288.25 ▲ +1.05% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:16  [chrome.exe] NQ1! 26,288.00 ▲ +1.04% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:17  [chrome.exe] NQ1! 26,284.75 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:18  [chrome.exe] NQ1! 26,284.50 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:18  [chrome.exe] NQ1! 26,285.00 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:19  [chrome.exe] NQ1! 26,285.25 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [RMB]
+
+--- WINDOW  2026/12/16 10:28:20  [chrome.exe] NQ1! 26,284.00 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:21  [chrome.exe] NQ1! 26,283.25 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:22  [chrome.exe] NQ1! 26,282.50 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:22  [chrome.exe] NQ1! 26,284.25 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:23  [chrome.exe] NQ1! 26,283.00 ▲ +1.03% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:24  [chrome.exe] NQ1! 26,281.75 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:25  [chrome.exe] NQ1! 26,282.25 ▲ +1.02% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:26  [chrome.exe] YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:34  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:44  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:28:44  [Discord.exe] Friends - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:48  [Discord.exe] Phòng dạy học | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:52  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:55  [Discord.exe] Class Room | Insight Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:28:57  [Discord.exe] #chat | Insight Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:29:08  [WindowsTerminal.exe] Windows Terminal
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:08  [WindowsTerminal.exe] C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:09  [Discord.exe] #chat | Insight Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:24  [chrome.exe] YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:24  [chrome.exe] NQ1! 26,259.25 ▲ +0.93% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:24  [chrome.exe] NQ1! 26,261.00 ▲ +0.94% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:29:25  [chrome.exe] NQ1! 26,262.25 ▲ +0.95% Lit - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:29:26  [chrome.exe] NQ1! 26,263.00 ▲ +0.95% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:27  [chrome.exe] NQ1! 26,263.25 ▲ +0.95% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:28  [Discord.exe] #chat | Insight Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:28  [chrome.exe] NQ1! 26,263.25 ▲ +0.95% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:28  [chrome.exe] NQ1! 26,264.00 ▲ +0.95% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:29  [chrome.exe] NQ1! 26,263.25 ▲ +0.95% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:30  [chrome.exe] NQ1! 26,264.00 ▲ +0.95% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:30  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:29:38  [chrome.exe] NQ1! 26,260.25 ▲ +0.94% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:29:38  [chrome.exe] YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:30:20  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:20  [Discord.exe] #chat | Insight Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:22  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:30:27  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:29  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:31  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:32  [chrome.exe] 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 này giúp cậu manifest tình yêu đẹp như lời bài hát | Yêu Em Hơn Mỗi Ngày, Từng Ngày Yêu Em - YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:35  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:35  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+  [RMB]
+  wa
+
+--- WINDOW  2026/12/16 10:30:36  [chrome.exe] 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 này giúp cậu manifest tình yêu đẹp như lời bài hát | Yêu Em Hơn Mỗi Ngày, Từng Ngày Yêu Em - YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:37  [chrome.exe] 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 𝐯𝐨̂̃ 𝐯𝐞̂̀: Mình sợ bản thân mình lại rung động thêm lần nữa.. #6 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:30:44  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:30:48  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+  dw
+  [RMB]
+  dddddwa[Esc]
+
+--- WINDOW  2026/12/16 10:30:58  [explorer.exe] (untitled)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:30:58  [chrome.exe] 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 𝐯𝐨̂̃ 𝐯𝐞̂̀: Mình sợ bản thân mình lại rung động thêm lần nữa.. #6 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [Esc]
+
+--- WINDOW  2026/12/16 10:31:17  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+  [LMB]
+  wadc acaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaca
+  [RMB]
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac
+
+--- WINDOW  2026/12/16 10:31:43  [chrome.exe] 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 𝐯𝐨̂̃ 𝐯𝐞̂̀: Mình sợ bản thân mình lại rung động thêm lần nữa.. #6 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:31:46  [RobloxPlayerBeta.exe] Roblox
+----------------------------------------------------------------------------
+  [RMB]
+  wc aacd
+  [RMB]
+  a
+  [LMB]
+  w
+  [LMB]
+  anb
+  [LMB]
+  [LMB]
+  [LMB]
+  wd
+  [RMB]
+  aad
+  [LMB]
+  ad
+  [RMB]
+  dddddddda
+  [MMB]
+  a
+  [MMB]
+  aw
+
+--- WINDOW  2026/12/16 10:32:13  [chrome.exe] 𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 𝐯𝐨̂̃ 𝐯𝐞̂̀: Mình sợ bản thân mình lại rung động thêm lần nữa.. #6 - YouTube - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:32:15  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:32:15  [explorer.exe] Program Manager
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/16 10:32:17  [chrome.exe] NQ1! 26,241.75 ▲ +0.87% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:32:18  [chrome.exe] NQ1! 26,241.00 ▲ +0.86% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:32:18  [chrome.exe] NQ1! 26,242.50 ▲ +0.87% Lit - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:32:18  (no active window)
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/16 10:32:19  [Discord.exe] Giải trí 🎮 | ICT Trader - Discord
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/16 10:32:21  [Discord.exe] #recap-chatchung | SuSu ISLAND - Discord
+----------------------------------------------------------------------------
