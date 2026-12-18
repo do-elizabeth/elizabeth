@@ -1,0 +1,566 @@
+﻿
+--- WINDOW  2026/12/18 19:45:05  [chrome.exe] 45157.82 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:45:22  [chrome.exe] 45166.53 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:45:49  [chrome.exe] 45175.34 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:46:17  [chrome.exe] 45212.05 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:46:43  [chrome.exe] 45292.84 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:47:09  [chrome.exe] 45299.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:47:37  [chrome.exe] 45291.42 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:48:04  [chrome.exe] 45261.62 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:48:32  [chrome.exe] 45245.63 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:48:58  [chrome.exe] 45241.84 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:49:26  [chrome.exe] 45210.76 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:49:55  [chrome.exe] 45292.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:50:23  [chrome.exe] 45271.75 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:50:51  [chrome.exe] 45263.31 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:51:17  [chrome.exe] 45275.01 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:51:44  [chrome.exe] 45256.01 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:52:11  [chrome.exe] 45247.67 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:52:38  [chrome.exe] 45238.66 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:53:06  [chrome.exe] 45269.42 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:53:33  [chrome.exe] 45306.56 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:54:26  [chrome.exe] 45333.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:54:29  [chrome.exe] 45331.13 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:54:36  [chrome.exe] 45333.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:54:55  [chrome.exe] 45365.16 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:55:05  [chrome.exe] 45445.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:55:22  [chrome.exe] 45401.22 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:55:51  [chrome.exe] 45380.32 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:56:14  [chrome.exe] 45396.51 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:56:43  [chrome.exe] 45400.46 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:56:56  [chrome.exe] 45490.84 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:56:57  [chrome.exe] 45499.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:57:03  [chrome.exe] 45521.87 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:57:10  [chrome.exe] 45551.17 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:57:27  [chrome.exe] 45555.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:57:31  [chrome.exe] 45618.40 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:57:37  [chrome.exe] 45650.14 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:57:54  [chrome.exe] 45632.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:04  [chrome.exe] 45676.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:08  [chrome.exe] 45668.37 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:09  [chrome.exe] 45670.78 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:15  [chrome.exe] 45700.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:21  [chrome.exe] 45774.40 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:21  [chrome.exe] 45768.57 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:22  [chrome.exe] 45741.86 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:24  [chrome.exe] 45742.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:33  [chrome.exe] 45726.46 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:58:34  [chrome.exe] 45689.47 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:59:01  [chrome.exe] 45776.08 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 19:59:04  [chrome.exe] 45719.56 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:00:24  [chrome.exe] 45722.39 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:00:31  [chrome.exe] 45792.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:00:35  [chrome.exe] 45789.58 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:00:52  [chrome.exe] 45729.77 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:01:22  [chrome.exe] 45667.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:05  [chrome.exe] BTCUSDT 45,590.23 ▲ +1.67% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:29  [chrome.exe] BTCUSDT 45,565.52 ▲ +1.62% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:32  [chrome.exe] 45667.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:35  [chrome.exe] 45565.92 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/18 20:02:44  [chrome.exe] 45541.16 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:49  [chrome.exe] BTCUSDT 45,545.94 ▲ +1.58% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:51  [chrome.exe] BTCUSDT 45,546.55 ▲ +1.58% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:51  [chrome.exe] BTCUSDT 45,545.09 ▲ +1.58% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:54  [chrome.exe] BTCUSDT 45,533.23 ▲ +1.55% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:55  [chrome.exe] BTCUSDT 45,539.16 ▲ +1.56% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:56  [chrome.exe] BTCUSDT 45,523.08 ▲ +1.53% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:58  [chrome.exe] BTCUSDT 45,559.00 ▲ +1.61% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:02:59  [chrome.exe] BTCUSDT 45,512.33 ▲ +1.5% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:03:01  [chrome.exe] BTCUSDT 45,489.08 ▲ +1.45% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:03:02  [chrome.exe] BTCUSDT 45,519.58 ▲ +1.52% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:03:04  [chrome.exe] BTCUSDT 45,498.08 ▲ +1.47% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:03:06  [chrome.exe] BTCUSDT 45,501.06 ▲ +1.48% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:03:07  [chrome.exe] 45541.16 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:03:12  [chrome.exe] 45446.47 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  44
+
+--- WINDOW  2026/12/18 20:03:41  [chrome.exe] 45483.51 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:04:07  [chrome.exe] 45494.13 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:04:34  [chrome.exe] 45496.69 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:05:01  [chrome.exe] 45498.42 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:05:29  [chrome.exe] 45512.63 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:05:57  [chrome.exe] 45525.37 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:06:18  [chrome.exe] 45536.37 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:06:24  [chrome.exe] 45529.31 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:06:52  [chrome.exe] 45552.84 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:07:21  [chrome.exe] 45548.69 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:07:45  [chrome.exe] 45540.93 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:08:12  [chrome.exe] 45566.90 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:08:40  [chrome.exe] 45554.75 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:09:06  [chrome.exe] 45526.13 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:09:18  [chrome.exe] 45515.48 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:09:34  [chrome.exe] 45489.14 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:10:02  [chrome.exe] 45480.87 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:10:30  [chrome.exe] 45498.57 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:10:58  [chrome.exe] 45461.25 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:11:25  [chrome.exe] 45476.79 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:11:52  [chrome.exe] 45544.75 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:12:19  [chrome.exe] 45612.50 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:12:21  [chrome.exe] 45632.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:12:23  [chrome.exe] 45631.94 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:12:45  [chrome.exe] 45677.75 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:13:13  [chrome.exe] 45728.98 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:13:13  [chrome.exe] 45727.36 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:13:41  [chrome.exe] 45734.62 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:13:49  [chrome.exe] 45874.58 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:13:50  [chrome.exe] 45874.56 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:13:51  [chrome.exe] 45998.99 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:14:09  [chrome.exe] 45793.52 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:14:22  [chrome.exe] 45780.17 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:14:35  [chrome.exe] 45798.46 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:15:03  [chrome.exe] 45762.09 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:15:34  [chrome.exe] BTCUSDT 45,797.88 ▲ +2.14% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:15:38  [chrome.exe] BTCUSDT 45,806.52 ▲ +2.16% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:15:39  [chrome.exe] BTCUSDT 45,783.45 ▲ +2.11% Unnamed - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:15:52  [chrome.exe] 45792.34 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/18 20:16:00  [chrome.exe] 45729.00 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/18 20:16:26  [chrome.exe] 45688.59 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+  [LMB]
+
+--- WINDOW  2026/12/18 20:16:53  [chrome.exe] 45703.60 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+  [LMB]
+
+--- WINDOW  2026/12/18 20:17:20  [chrome.exe] 45711.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:17:48  [chrome.exe] 45737.63 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:18:14  [chrome.exe] 45685.76 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:19:10  [chrome.exe] 45773.58 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:19:37  [chrome.exe] 45703.75 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:20:04  [chrome.exe] 45661.96 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:20:32  [chrome.exe] 45652.82 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:21:04  [chrome.exe] 45671.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:21:27  [chrome.exe] 45636.47 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:21:55  [chrome.exe] 45619.86 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:22:23  [chrome.exe] 45608.06 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:22:49  [chrome.exe] 45606.03 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:23:16  [chrome.exe] 45619.86 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:23:44  [chrome.exe] 45592.19 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:24:10  [chrome.exe] 45577.26 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:24:38  [chrome.exe] 45578.13 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:25:06  [chrome.exe] 45611.03 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:25:33  [chrome.exe] 45572.79 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:26:00  [chrome.exe] 45547.96 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:26:26  [chrome.exe] 45535.13 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:26:54  [chrome.exe] 45542.68 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:27:03  [chrome.exe] 45526.70 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:27:21  [chrome.exe] 45528.62 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:27:48  [chrome.exe] 45545.66 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:28:16  [chrome.exe] 45505.68 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:28:39  [chrome.exe] 45513.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:28:44  [chrome.exe] 45512.67 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:29:08  [chrome.exe] 45482.53 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:29:11  [chrome.exe] 45499.11 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:29:37  [chrome.exe] 45453.63 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:30:04  [chrome.exe] 45484.74 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:30:32  [chrome.exe] 45482.58 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:31:02  [chrome.exe] 45463.39 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:31:29  [chrome.exe] 45519.21 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:31:57  [chrome.exe] 45453.47 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:32:24  [chrome.exe] 45486.82 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:32:51  [chrome.exe] 45493.20 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:33:17  [chrome.exe] 45524.44 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:33:46  [chrome.exe] 45548.24 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:34:14  [chrome.exe] 45502.39 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:34:41  [chrome.exe] 45518.71 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:34:51  [chrome.exe] 45507.81 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:35:09  [chrome.exe] 45498.96 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:35:37  [chrome.exe] 45424.95 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:36:06  [chrome.exe] 45398.80 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:36:33  [chrome.exe] 45444.36 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:36:59  [chrome.exe] 45415.97 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:37:28  [chrome.exe] 45387.98 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:37:54  [chrome.exe] 45362.07 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:38:21  [chrome.exe] 45315.38 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:38:22  [chrome.exe] 45317.81 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:38:44  [chrome.exe] 45309.39 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:38:49  [chrome.exe] 45270.88 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:39:15  [chrome.exe] 45218.76 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:39:37  [chrome.exe] 45217.48 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:39:42  [chrome.exe] 45219.92 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:40:09  [chrome.exe] 45278.32 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:40:37  [chrome.exe] 45305.19 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:41:04  [chrome.exe] 45364.24 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:41:30  [chrome.exe] 45356.60 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:41:58  [chrome.exe] 45365.14 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:42:26  [chrome.exe] 45368.22 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:43:20  [chrome.exe] 45314.70 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:43:45  [chrome.exe] 45273.18 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:43:46  [chrome.exe] 45269.85 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:43:58  [chrome.exe] 45268.76 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:44:14  [chrome.exe] 45261.87 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
+
+--- WINDOW  2026/12/18 20:44:42  [chrome.exe] 45260.22 | BTCUSDTUSDT Perp | Poloniex - Google Chrome
+----------------------------------------------------------------------------
